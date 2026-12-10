@@ -60,8 +60,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NOTES: ${{ steps.version.outputs.notes }}
         run: |
+          # 0.x versions are test builds: mark them pre-release on GitHub.
+          prerelease=()
+          [[ "${{ steps.version.outputs.version }}" == 0.* ]] && prerelease=(--prerelease)
           gh release create "$GITHUB_REF_NAME" "${{ steps.package.outputs.zip }}" \
-            --title "${{ steps.version.outputs.version }}" --notes "$NOTES"
+            --title "${{ steps.version.outputs.version }}" --notes "$NOTES" "${prerelease[@]}"
 
       - name: Update manifest on gh-pages
         env:
