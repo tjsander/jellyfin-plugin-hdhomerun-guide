@@ -1,5 +1,6 @@
 using System.Globalization;
 using Jellyfin.Plugin.HdHomeRunGuide.Configuration;
+using Jellyfin.Plugin.HdHomeRunGuide.Guide;
 using MediaBrowser.Common.Configuration;
 using MediaBrowser.Common.Plugins;
 using MediaBrowser.Model.Plugins;
@@ -27,6 +28,9 @@ public class Plugin : BasePlugin<PluginConfiguration>, IHasWebPages
     }
 
     public static Plugin? Instance { get; private set; }
+
+    /// <summary>Gets or sets the result of the most recent guide refresh.</summary>
+    public GuideStatus Status { get; set; } = new();
 
     public override string Name => "HDHomeRun Guide";
 

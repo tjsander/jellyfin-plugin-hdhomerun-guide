@@ -12,12 +12,13 @@ endpoint, which could change without notice.
 1. Dashboard → Plugins → Repositories → **+**, URL:
    `https://raw.githubusercontent.com/tjsander/jellyfin-plugin-hdhomerun-guide/gh-pages/manifest.json`
 2. Catalog → **HDHomeRun Guide** → Install, then restart Jellyfin.
-3. Plugins → HDHomeRun Guide: set the tuner address, save, and note the output path.
-4. Scheduled Tasks → Live TV → run **Refresh HDHomeRun guide file**.
-5. Live TV → TV Guide Data Providers → **+** → XMLTV, path = the output path. Map any channels
+3. Plugins → HDHomeRun Guide. If your HDHomeRun is already under Live TV → Tuner Devices, the
+   plugin finds it and builds the guide on startup; otherwise enter its address and save, and the
+   guide is built right away. The Status section shows the result. Note the output path.
+4. Live TV → TV Guide Data Providers → **+** → XMLTV, path = the output path. Map any channels
    that don't match automatically (XMLTV channel ids are the tuner's guide numbers, e.g. 2.1).
 
-The file is rebuilt at startup and every 6 hours, then Jellyfin's Refresh Guide task runs.
+The file is also rebuilt at startup and every 6 hours, then Jellyfin's Refresh Guide task runs.
 
 ## Build locally
 

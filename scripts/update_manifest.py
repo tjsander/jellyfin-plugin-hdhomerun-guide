@@ -50,7 +50,7 @@ def main():
         overview=env["PLUGIN_OVERVIEW"],
         owner=env["PLUGIN_OWNER"],
         category=env["PLUGIN_CATEGORY"],
-        imageUrl="",
+        imageUrl=env.get("PLUGIN_IMAGE_URL", ""),
     )
 
     entry = {

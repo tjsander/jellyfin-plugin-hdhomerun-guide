@@ -14,10 +14,22 @@
                     and writes them as an XMLTV file. To use it, add an <b>XMLTV</b> provider under
                     Live TV → TV Guide Data Providers and give it the output path below.
                 </p>
+
+                <div class="verticalSection" style="margin-bottom: 2em;">
+                    <h3 class="sectionTitle">Status</h3>
+                    <div id="HdhrStatus" class="fieldDescription">Loading…</div>
+                    <button is="emby-button" type="button" id="HdhrRefreshNow" class="raised emby-button" style="margin-top: 1em;">
+                        <span>Refresh now</span>
+                    </button>
+                </div>
+
                 <form id="HdHomeRunGuideConfigForm">
                     <div class="inputContainer">
                         <input is="emby-input" type="text" id="TunerAddress" label="Tuner address" />
-                        <div class="fieldDescription">IP address or host name of the HDHomeRun, e.g. 192.168.1.100.</div>
+                        <div class="fieldDescription">
+                            IP address or host name of the HDHomeRun, e.g. 192.168.1.100. Leave blank to use the
+                            HDHomeRun already set up under Live TV → Tuner Devices. The guide is built as soon as you save.
+                        </div>
                     </div>
                     <div class="inputContainer">
                         <input is="emby-input" type="number" id="HoursAhead" min="6" max="168" label="Hours of listings to request" />
@@ -33,10 +45,7 @@
                             <span>Run Jellyfin's Refresh Guide task after writing the file</span>
                         </label>
                     </div>
-                    <p>
-                        The file is rebuilt at startup and every 6 hours. To build it now, run
-                        <b>Refresh HDHomeRun guide file</b> under Scheduled Tasks → Live TV.
-                    </p>
+                    <p class="fieldDescription">The file is also rebuilt at startup and every 6 hours.</p>
                     <div>
                         <button is="emby-button" type="submit" class="raised button-submit block emby-button">
                             <span>Save</span>
@@ -46,37 +55,97 @@
             </div>
         </div>
         <script type="text/javascript">
-            var HdHomeRunGuideConfig = {
-                pluginUniqueId: 'b1b36e63-73c3-48bf-b255-e110f7cdb698'
-            };
+            (function () {
+                var pluginId = 'b1b36e63-73c3-48bf-b255-e110f7cdb698';
+                var page = document.querySelector('#HdHomeRunGuideConfigPage');
+                var pollTimer = null;
 
-            document.querySelector('#HdHomeRunGuideConfigPage')
-                .addEventListener('pageshow', function () {
+                function fmt(iso) {
+                    return iso ? new Date(iso).toLocaleString() : '';
+                }
+
+                function esc(text) {
+                    var div = document.createElement('div');
+                    div.textContent = text == null ? '' : String(text);
+                    return div.innerHTML;
+                }
+
+                function showStatus(s) {
+                    var lines = [];
+                    if (s.Running) {
+                        lines.push('<b>Refreshing…</b>');
+                    }
+                    if (s.Error) {
+                        lines.push('<span style="color:#e06c6c;"><b>Last attempt failed</b> (' + esc(fmt(s.LastAttempt)) + '): ' + esc(s.Error) + '</span>');
+                    }
+                    if (s.LastSuccess) {
+                        lines.push('Last refresh ' + esc(fmt(s.LastSuccess)) + ': ' + esc(s.Programs.toLocaleString()) +
+                            ' programs on ' + esc(s.Channels) + ' channels from ' + esc(s.TunerName || 'the tuner') +
+                            (s.AddressSource === 'jellyfin' ? ' (found under Live TV tuners)' : '') +
+                            ', listings through ' + esc(fmt(s.ListingsThrough)) + '.');
+                    }
+                    if (!lines.length) {
+                        lines.push('No refresh has run since Jellyfin started.');
+                    }
+                    page.querySelector('#HdhrStatus').innerHTML = lines.join('<br>');
+
+                    // Keep polling while a refresh is running.
+                    clearTimeout(pollTimer);
+                    if (s.Running) {
+                        pollTimer = setTimeout(loadStatus, 2000);
+                    }
+                }
+
+                function loadStatus() {
+                    return ApiClient.getJSON(ApiClient.getUrl('HdHomeRunGuide/Status')).then(showStatus, function () {
+                        page.querySelector('#HdhrStatus').textContent = 'Couldn\'t load status.';
+                    });
+                }
+
+                // A queued refresh takes a moment to start; check a few times.
+                function watchForRefresh() {
+                    [1000, 3000, 6000].forEach(function (ms) { setTimeout(loadStatus, ms); });
+                }
+
+                page.addEventListener('pageshow', function () {
                     Dashboard.showLoadingMsg();
-                    ApiClient.getPluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId).then(function (config) {
-                        document.querySelector('#TunerAddress').value = config.TunerAddress || '';
-                        document.querySelector('#HoursAhead').value = config.HoursAhead || 48;
-                        document.querySelector('#OutputPath').value = config.OutputPath || '';
-                        document.querySelector('#TriggerGuideRefresh').checked = !!config.TriggerGuideRefresh;
+                    ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                        page.querySelector('#TunerAddress').value = config.TunerAddress || '';
+                        page.querySelector('#HoursAhead').value = config.HoursAhead || 48;
+                        page.querySelector('#OutputPath').value = config.OutputPath || '';
+                        page.querySelector('#TriggerGuideRefresh').checked = !!config.TriggerGuideRefresh;
                         Dashboard.hideLoadingMsg();
+                    });
+                    loadStatus();
+                });
+
+                page.addEventListener('pagehide', function () {
+                    clearTimeout(pollTimer);
+                });
+
+                page.querySelector('#HdhrRefreshNow').addEventListener('click', function () {
+                    ApiClient.ajax({ type: 'POST', url: ApiClient.getUrl('HdHomeRunGuide/Refresh') }).then(function () {
+                        page.querySelector('#HdhrStatus').innerHTML = '<b>Refresh queued…</b>';
+                        watchForRefresh();
                     });
                 });
 
-            document.querySelector('#HdHomeRunGuideConfigForm')
-                .addEventListener('submit', function (e) {
+                page.querySelector('#HdHomeRunGuideConfigForm').addEventListener('submit', function (e) {
                     Dashboard.showLoadingMsg();
-                    ApiClient.getPluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId).then(function (config) {
-                        config.TunerAddress = document.querySelector('#TunerAddress').value.trim();
-                        config.HoursAhead = parseInt(document.querySelector('#HoursAhead').value, 10) || 48;
-                        config.OutputPath = document.querySelector('#OutputPath').value.trim();
-                        config.TriggerGuideRefresh = document.querySelector('#TriggerGuideRefresh').checked;
-                        ApiClient.updatePluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId, config).then(function (result) {
+                    ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                        config.TunerAddress = page.querySelector('#TunerAddress').value.trim();
+                        config.HoursAhead = parseInt(page.querySelector('#HoursAhead').value, 10) || 48;
+                        config.OutputPath = page.querySelector('#OutputPath').value.trim();
+                        config.TriggerGuideRefresh = page.querySelector('#TriggerGuideRefresh').checked;
+                        ApiClient.updatePluginConfiguration(pluginId, config).then(function (result) {
                             Dashboard.processPluginConfigurationUpdateResult(result);
+                            watchForRefresh();
                         });
                     });
                     e.preventDefault();
                     return false;
                 });
+            })();
         </script>
     </div>
 </body>

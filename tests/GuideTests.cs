@@ -104,6 +104,15 @@ public class GuideTests
         Assert.InRange(calls, 2, 24);
     }
 
+    [Theory]
+    [InlineData("192.168.1.100", "192.168.1.100")]
+    [InlineData("http://192.168.1.100", "192.168.1.100")]
+    [InlineData("http://192.168.1.100/", "192.168.1.100")]
+    [InlineData(" hdhomerun.local ", "hdhomerun.local")]
+    [InlineData("http://192.168.1.100:8080", "192.168.1.100:8080")]
+    public void TunerUrlReducesToHost(string url, string expected)
+        => Assert.Equal(expected, TunerDetector.HostFromTunerUrl(url));
+
     private sealed class StubHandler(Func<Uri, string> respond) : HttpMessageHandler
     {
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)

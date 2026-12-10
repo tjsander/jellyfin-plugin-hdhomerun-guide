@@ -17,6 +17,7 @@ ZIP="$DIST_DIR/${ZIP_PREFIX}_${VERSION}.zip"
 rm -rf "$FOLDER" "$ZIP"
 mkdir -p "$FOLDER"
 cp "$PUBLISH_DIR/Jellyfin.Plugin.HdHomeRunGuide.dll" "$FOLDER/"
+cp "$(dirname "$0")/../assets/logo.png" "$FOLDER/logo.png"
 
 cat > "$FOLDER/meta.json" <<EOF
 {
@@ -24,6 +25,7 @@ cat > "$FOLDER/meta.json" <<EOF
   "changelog": "",
   "description": "$PLUGIN_DESCRIPTION",
   "guid": "$PLUGIN_GUID",
+  "imagePath": "logo.png",
   "name": "$PLUGIN_NAME",
   "overview": "$PLUGIN_OVERVIEW",
   "owner": "$PLUGIN_OWNER",

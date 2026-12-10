@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16324f"/>
+      <stop offset="1" stop-color="#0b1a2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+
+  <!-- Antenna: mast, crossbars, signal arcs -->
+  <g stroke="#e8eef5" stroke-linecap="round" fill="none">
+    <line x1="150" y1="110" x2="150" y2="290" stroke-width="10"/>
+    <line x1="100" y1="140" x2="200" y2="140" stroke-width="8"/>
+    <line x1="112" y1="172" x2="188" y2="172" stroke-width="8"/>
+    <line x1="124" y1="204" x2="176" y2="204" stroke-width="8"/>
+    <line x1="120" y1="290" x2="180" y2="290" stroke-width="10"/>
+  </g>
+  <g stroke="#f2a93b" stroke-linecap="round" fill="none" stroke-width="8">
+    <path d="M 196 92 A 48 48 0 0 1 222 132"/>
+    <path d="M 204 66 A 78 78 0 0 1 248 132"/>
+  </g>
+  <circle cx="150" cy="104" r="9" fill="#f2a93b"/>
+
+  <!-- Guide grid: three channel rows of programme blocks -->
+  <g>
+    <rect x="290" y="104" width="38" height="40" rx="6" fill="#3b5a7a"/>
+    <rect x="336" y="104" width="120" height="40" rx="6" fill="#f2a93b"/>
+    <rect x="464" y="104" width="96" height="40" rx="6" fill="#3b5a7a"/>
+
+    <rect x="290" y="160" width="38" height="40" rx="6" fill="#3b5a7a"/>
+    <rect x="336" y="160" width="72" height="40" rx="6" fill="#5c7fa3"/>
+    <rect x="416" y="160" width="144" height="40" rx="6" fill="#3b5a7a"/>
+
+    <rect x="290" y="216" width="38" height="40" rx="6" fill="#3b5a7a"/>
+    <rect x="336" y="216" width="168" height="40" rx="6" fill="#5c7fa3"/>
+    <rect x="512" y="216" width="48" height="40" rx="6" fill="#3b5a7a"/>
+  </g>
+  <!-- "Now" marker -->
+  <line x1="372" y1="88" x2="372" y2="272" stroke="#e8eef5" stroke-width="4" stroke-linecap="round"/>
+</svg>
