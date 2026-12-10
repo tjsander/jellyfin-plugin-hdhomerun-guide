@@ -1,0 +1,93 @@
+# Push a tag like v1.0.1 to build, publish a GitHub release with the plugin zip,
+# and add that version to manifest.json on the gh-pages branch.
+#
+# Jellyfin repository URL:
+#   https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/manifest.json
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Work out version
+        id: version
+        run: |
+          # v1.2 -> 1.2.0.0, v1.2.3 -> 1.2.3.0 (Jellyfin uses four-part versions)
+          raw="${GITHUB_REF_NAME#v}"
+          IFS=. read -r a b c d <<< "$raw"
+          version="${a:-0}.${b:-0}.${c:-0}.${d:-0}"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Bad tag: $GITHUB_REF_NAME"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+          # Annotated tag message becomes the changelog.
+          git fetch --tags --force
+          notes="$(git tag -l --format='%(contents)' "$GITHUB_REF_NAME" | sed '/^-----BEGIN PGP/,$d')"
+          [ -n "$notes" ] || notes="Release $version"
+          { echo "notes<<EOF_NOTES"; echo "$notes"; echo "EOF_NOTES"; } >> "$GITHUB_OUTPUT"
+
+      - name: Test
+        run: dotnet test tests -c Release --nologo
+
+      - name: Build and package
+        id: package
+        run: |
+          v=${{ steps.version.outputs.version }}
+          dotnet publish src -c Release -o out --nologo \
+            -p:Version=$v -p:AssemblyVersion=$v -p:FileVersion=$v
+          echo "zip=$(scripts/package.sh "$v" out dist)" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTES: ${{ steps.version.outputs.notes }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "${{ steps.package.outputs.zip }}" \
+            --title "${{ steps.version.outputs.version }}" --notes "$NOTES"
+
+      - name: Update manifest on gh-pages
+        env:
+          NOTES: ${{ steps.version.outputs.notes }}
+        run: |
+          v=${{ steps.version.outputs.version }}
+          zip="${{ steps.package.outputs.zip }}"
+          url="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/$(basename "$zip")"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch origin gh-pages
+            git worktree add pages origin/gh-pages
+            git -C pages switch -c gh-pages
+          else
+            git worktree add --detach pages
+            git -C pages switch --orphan gh-pages
+          fi
+
+          python3 scripts/update_manifest.py pages/manifest.json "$zip" "$v" "$url" "$NOTES"
+          git -C pages add manifest.json
+          if git -C pages diff --cached --quiet; then
+            echo "manifest.json already up to date"
+          else
+            git -C pages commit -m "Add $v to manifest"
+            git -C pages push origin gh-pages
+          fi

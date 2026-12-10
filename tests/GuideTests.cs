@@ -116,7 +116,7 @@ public class GuideTests
 
 /// <summary>
 /// Runs against a real tuner and SiliconDust. Skipped unless HDHR_TUNER is set, e.g.
-/// HDHR_TUNER=192.168.1.29 dotnet test tests --filter LiveTests
+/// HDHR_TUNER=192.168.1.100 dotnet test tests --filter LiveTests
 /// </summary>
 public class LiveTests
 {

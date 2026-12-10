@@ -4,7 +4,7 @@ namespace Jellyfin.Plugin.HdHomeRunGuide.Configuration;
 
 public class PluginConfiguration : BasePluginConfiguration
 {
-    /// <summary>Gets or sets the tuner's IP address or host name, e.g. 192.168.1.29.</summary>
+    /// <summary>Gets or sets the tuner's IP address or host name, e.g. 192.168.1.100.</summary>
     public string TunerAddress { get; set; } = string.Empty;
 
     /// <summary>Gets or sets how many hours of listings to request. SiliconDust usually has 36–48.</summary>
