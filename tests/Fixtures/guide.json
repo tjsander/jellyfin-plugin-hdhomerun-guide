@@ -1,0 +1,2638 @@
+[
+    {
+        "GuideNumber": "2.1",
+        "GuideName": "KATUDT",
+        "Affiliate": "ABC",
+        "ImageURL": "https://img.hdhomerun.com/channels/US20292.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "Live with Kelly and Mark",
+                "EpisodeNumber": "S05E67",
+                "EpisodeTitle": "Shopping Day at Live; Live's Holiday Checklist",
+                "Synopsis": "Actor Simu Liu (Marvel Studios' \"Avengers: Doomsday\"); \"Shopping Day at Live\" with Shannon Doherty; Live's Holiday Checklist continues with Amy Goodman.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C24324378ENE2OF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24324378ENE2OF.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "First": 1,
+                "Title": "GMA3",
+                "EpisodeNumber": "S07E58",
+                "Synopsis": "Actress Danica McKellar; spinal cord injury survivor Fergus Farrell; directors David Austin and Andy Morahan; actors Tom Hiddleston and Hayley Atwell; Deals & Steals with Tory Johnson.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18453378ENHMJK",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18453378ENHMJK.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "General Hospital",
+                "EpisodeNumber": "S64E66",
+                "Synopsis": "Carly pleads with Sonny and Jason; Anna fears for Valentin; Willow and Brook Lynn trade accusations; Jude makes a risky move; Nina gets a surprise visitor.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183893EN858V",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183893EN858V.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E121",
+                "EpisodeTitle": "Ezra Frech",
+                "Synopsis": "Ezra Frech joins Drew to recap his winning season on \"Dancing With the Stars.\"",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E122",
+                "EpisodeTitle": "Jennette McCurdy; Rick Springfield",
+                "Synopsis": "Jennette McCurdy tells Drew about her new guided journal, \"The Examined Year\"; Rick Springfield sits down with Valerie Bertinelli.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Jeopardy!",
+                "EpisodeNumber": "S42E64",
+                "OriginalAirdate": 1764806400,
+                "SeriesID": "C184056EN6FJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184056EN6FJY.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "First": 1,
+                "Title": "KATU News First at 3:30P",
+                "OriginalAirdate": 1774828800,
+                "SeriesID": "C32486483ENTJ4H",
+                "ImageURL": "https://img.hdhomerun.com/titles/C32486483ENTJ4H.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "2.2",
+        "GuideName": "KATUDT2",
+        "ImageURL": "https://img.hdhomerun.com/channels/US62792.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "ARC Portland",
+                "OriginalAirdate": 1735862400,
+                "SeriesID": "C29100708EN6MGR",
+                "ImageURL": "https://img.hdhomerun.com/titles/C29100708EN6MGR.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "AM Northwest",
+                "OriginalAirdate": 946684800,
+                "SeriesID": "C553982EN9H4H",
+                "ImageURL": "https://img.hdhomerun.com/titles/C553982EN9H4H.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E121",
+                "EpisodeTitle": "Ezra Frech",
+                "Synopsis": "Ezra Frech joins Drew to recap his winning season on \"Dancing With the Stars.\"",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E122",
+                "EpisodeTitle": "Jennette McCurdy; Rick Springfield",
+                "Synopsis": "Jennette McCurdy tells Drew about her new guided journal, \"The Examined Year\"; Rick Springfield sits down with Valerie Bertinelli.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "Live with Kelly and Mark",
+                "EpisodeNumber": "S05E67",
+                "EpisodeTitle": "Shopping Day at Live; Live's Holiday Checklist",
+                "Synopsis": "Actor Simu Liu (Marvel Studios' \"Avengers: Doomsday\"); \"Shopping Day at Live\" with Shannon Doherty; Live's Holiday Checklist continues with Amy Goodman.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C24324378ENE2OF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24324378ENE2OF.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "First": 1,
+                "Title": "The National News Desk",
+                "OriginalAirdate": 1632700800,
+                "SeriesID": "C20608447EN4RX5",
+                "ImageURL": "https://img.hdhomerun.com/titles/C20608447EN4RX5.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "First": 1,
+                "Title": "KATU News First at 3:30P",
+                "OriginalAirdate": 1774828800,
+                "SeriesID": "C32486483ENTJ4H",
+                "ImageURL": "https://img.hdhomerun.com/titles/C32486483ENTJ4H.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "2.3",
+        "GuideName": "KATUDT3",
+        "Affiliate": "COMET",
+        "ImageURL": "https://img.hdhomerun.com/channels/US89527.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Stargate SG-1",
+                "EpisodeNumber": "S07E22",
+                "EpisodeTitle": "Lost City",
+                "Synopsis": "O'Neill begins to process the information the Ancients planted in his brain; the team discovers what may be the lost city of Atlantis.",
+                "OriginalAirdate": 1079654400,
+                "SeriesID": "C184337ENII10",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184337ENII10.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Stargate SG-1",
+                "EpisodeNumber": "S08E01",
+                "EpisodeTitle": "New Order",
+                "Synopsis": "Carter is taken prisoner when she and Teal'c attempt to contact the Asgard; Dr. Weir and Daniel Jackson negotiate with untrustworthy adversaries.",
+                "OriginalAirdate": 1089331200,
+                "SeriesID": "C184337ENII10",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184337ENII10.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "The Librarians",
+                "EpisodeNumber": "S01E08",
+                "EpisodeTitle": "The Librarians and the Heart of Darkness",
+                "Synopsis": "The librarians encounter the house behind the legend of all haunted houses and set out to destroy it.",
+                "OriginalAirdate": 1420934400,
+                "SeriesID": "C10783325ENTF1A",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10783325ENTF1A.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "The Librarians",
+                "EpisodeNumber": "S01E09",
+                "EpisodeTitle": "And the City of Light",
+                "Synopsis": "An investigation into a missing person uncovers what appears to be an alien invasion in a small town.",
+                "OriginalAirdate": 1421539200,
+                "SeriesID": "C10783325ENTF1A",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10783325ENTF1A.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Grimm",
+                "EpisodeNumber": "S01E08",
+                "EpisodeTitle": "Game Ogre",
+                "Synopsis": "An escapee returns to Portland seeking revenge against those who put him behind bars; his unusual strength and high tolerance for pain makes Nick take notice; as the case escalates Nick and Juliette are put in danger and Monroe is called to help.",
+                "OriginalAirdate": 1326412800,
+                "SeriesID": "C8677098EN7BAV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C8677098EN7BAV.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "6.1",
+        "GuideName": "KOINDT",
+        "Affiliate": "CBS",
+        "ImageURL": "https://img.hdhomerun.com/channels/US21722.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "The Young and the Restless",
+                "EpisodeNumber": "S54E44",
+                "Synopsis": "Billy grills Chelsea for intel; Michael shares bad news with Lily; Adam crosses the line with Sally; Phyllis voices her concerns about Daniel and Audra.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183904ENCEVM",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183904ENCEVM.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "First": 1,
+                "Title": "KOIN 6 News at Noon",
+                "OriginalAirdate": 935971200,
+                "SeriesID": "C754741EN3LJ3",
+                "ImageURL": "https://img.hdhomerun.com/titles/C754741EN3LJ3.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "First": 1,
+                "Title": "The Bold and the Beautiful",
+                "EpisodeNumber": "S40E66",
+                "Synopsis": "Ridge suspects that something is amiss; Sheila makes a confession.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183907EN8LPW",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183907EN8LPW.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "Beyond the Gates",
+                "EpisodeNumber": "S02E227",
+                "Synopsis": "Vanessa clashes with Deanna and Donnell; Hayley defends herself to Kat and Ted; Kat expresses her concerns about her relationship; Joey intimidates Hayley; Dani confronts Bill about their past; Naomi encourages Jacob not to give up.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C28339808ENEX1K",
+                "ImageURL": "https://img.hdhomerun.com/titles/C28339808ENEX1K.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "The 700 Club",
+                "EpisodeNumber": "S2026E248",
+                "Synopsis": "Amazing stories of people who have experienced God's blessings.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183995ENHIY2",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183995ENHIY2.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "KOIN 6 News at 3pm",
+                "OriginalAirdate": 1789430400,
+                "SeriesID": "C34119015ENIXVS",
+                "ImageURL": "https://img.hdhomerun.com/titles/C34119015ENIXVS.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "6.2",
+        "GuideName": "KOINDT2",
+        "Affiliate": "GREATTV",
+        "ImageURL": "https://img.hdhomerun.com/channels/US30306.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Walker, Texas Ranger",
+                "OriginalAirdate": 735350400,
+                "SeriesID": "C184128EN8E2M",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184128EN8E2M.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Walker, Texas Ranger",
+                "OriginalAirdate": 735350400,
+                "SeriesID": "C184128EN8E2M",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184128EN8E2M.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Walker, Texas Ranger",
+                "OriginalAirdate": 735350400,
+                "SeriesID": "C184128EN8E2M",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184128EN8E2M.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Walker, Texas Ranger",
+                "OriginalAirdate": 735350400,
+                "SeriesID": "C184128EN8E2M",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184128EN8E2M.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Monk",
+                "OriginalAirdate": 1026432000,
+                "SeriesID": "C184807EN4D0D",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184807EN4D0D.jpg",
+                "Filter": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "6.3",
+        "GuideName": "KOINDT3",
+        "Affiliate": "REWIND TV",
+        "ImageURL": "https://img.hdhomerun.com/channels/US30307.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Dear John",
+                "EpisodeNumber": "S02E23",
+                "EpisodeTitle": "Aunt Red",
+                "Synopsis": "Angry at his uncaring father, Red's troubled teenage nephew Danny visits her and asks to stay with her; the support group offers help, so he stays with some of them; he connects only with Kirk, whose bad influence worries Red.",
+                "OriginalAirdate": 642211200,
+                "SeriesID": "C364519ENXOHV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C364519ENXOHV.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "The John Larroquette Show",
+                "EpisodeNumber": "S02E10",
+                "EpisodeTitle": "Just Like a Woman",
+                "Synopsis": "John and Dexter (John Larroquette, Daryl \"Chill\" Mitchell) each question their manliness while trying to add romance to their relationships.",
+                "OriginalAirdate": 786067200,
+                "SeriesID": "C184066EN9XF6",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184066EN9XF6.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "The John Larroquette Show",
+                "EpisodeNumber": "S02E11",
+                "EpisodeTitle": "A Cult to the System",
+                "Synopsis": "John (John Larroquette) learns his son (Omri Katz) has joined a religious cult; Eggers' parents (guest stars Marion Ross and Dick Martin) visit.",
+                "OriginalAirdate": 786672000,
+                "SeriesID": "C184066EN9XF6",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184066EN9XF6.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Becker",
+                "EpisodeNumber": "S05E21",
+                "EpisodeTitle": "Chris' Ex",
+                "Synopsis": "Becker's jealously level increases when Chris' all too friendly ex-husband shows up and stays at her apartment.",
+                "OriginalAirdate": 1050796800,
+                "SeriesID": "C184446ENZHUF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184446ENZHUF.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Becker",
+                "EpisodeNumber": "S05E22",
+                "EpisodeTitle": "Day Dream Believer",
+                "Synopsis": "Passionate dream about Chris torment Becker night after night.",
+                "OriginalAirdate": 1050796800,
+                "SeriesID": "C184446ENZHUF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184446ENZHUF.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Wings",
+                "EpisodeNumber": "S06E12",
+                "EpisodeTitle": "She's ... Back",
+                "Synopsis": "Joe still can't convince Brian and Helen that Sandy Cooper is obsessed with him when she returns to Nantucket.",
+                "OriginalAirdate": 789091200,
+                "SeriesID": "C183868ENJC89",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183868ENJC89.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Wings",
+                "EpisodeNumber": "S06E13",
+                "EpisodeTitle": "Have I Got a Couple for You",
+                "Synopsis": "Joe and Helen try to increase their social circle by meeting a couple (Tony Carreiro, Amy Von Nostrand) whom Fay knows.",
+                "OriginalAirdate": 789696000,
+                "SeriesID": "C183868ENJC89",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183868ENJC89.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Mad About You",
+                "EpisodeNumber": "S07E16",
+                "EpisodeTitle": "Millennium Bug",
+                "Synopsis": "Paul infuriates Jamie when he takes one of her dresses to a new dry cleaner; Paul dreams of Einstein.",
+                "OriginalAirdate": 925084800,
+                "SeriesID": "C183889ENRMKC",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183889ENRMKC.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Mad About You",
+                "EpisodeNumber": "S07E17",
+                "EpisodeTitle": "Separate Beds",
+                "Synopsis": "Paul and Jamie (Paul Reiser, Helen Hunt) decide they need space away from each other; Ira (John Pankow) becomes Marvin's (guest star Jeff Garlin) wrestling manager. Randy \"Macho Man\" Savage guest stars as himself.",
+                "OriginalAirdate": 925689600,
+                "SeriesID": "C183889ENRMKC",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183889ENRMKC.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "8.1",
+        "GuideName": "KGWDT",
+        "Affiliate": "NBC",
+        "ImageURL": "https://img.hdhomerun.com/channels/US20378.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "Inside Edition",
+                "EpisodeNumber": "S39E63",
+                "EpisodeTitle": "TikTok Diamonds",
+                "Synopsis": "How you can buy a diamond in time for the holidays for the cheapest price imaginable.",
+                "OriginalAirdate": 1796774400,
+                "SeriesID": "C184110ENRGT5",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184110ENRGT5.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "First": 1,
+                "Title": "KGW News at Noon",
+                "OriginalAirdate": 1405987200,
+                "SeriesID": "C10902993ENC31F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10902993ENC31F.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Mutual of Omaha's Wild Kingdom Protecting the Wild",
+                "EpisodeNumber": "S04E01",
+                "EpisodeTitle": "Return of the Jaguars",
+                "Synopsis": "Dr. Rae and Peter travel to a Costa Rican reserve where former cattle ranches have transformed into a thriving ecosystem for wildlife; working with jaguar researchers, they uncover why these apex predators thrive as they hunt nesting sea turtles.",
+                "OriginalAirdate": 1790985600,
+                "SeriesID": "C25783436ENJ181",
+                "ImageURL": "https://img.hdhomerun.com/titles/C25783436ENJ181.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "NBC News Daily",
+                "EpisodeNumber": "S2026E231",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C22712535ENBQXP",
+                "ImageURL": "https://img.hdhomerun.com/titles/C22712535ENBQXP.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Dateline",
+                "EpisodeNumber": "S05E05",
+                "EpisodeTitle": "The Waiting Car",
+                "Synopsis": "A man uses a dating site to meet and murder a college student.",
+                "OriginalAirdate": 1632009600,
+                "SeriesID": "C13159645ENZVN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C13159645ENZVN9.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Dateline",
+                "EpisodeNumber": "S10E10",
+                "EpisodeTitle": "The Day Dee Disappeared",
+                "Synopsis": "When Dee Warner vanishes from her farm, her family is alarmed as her car is still in the driveway and her wedding ring is left behind; after three years of countless leads and no answers, a single X-ray image reveals the truth.",
+                "OriginalAirdate": 1789948800,
+                "SeriesID": "C13159645ENZVN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C13159645ENZVN9.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "8.5",
+        "GuideName": "OFFAIR",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "SIGN OFF",
+                "Synopsis": "Sign off.",
+                "OriginalAirdate": 1129161600,
+                "SeriesID": "C480440ENJNJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C480440ENJNJY.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "SIGN OFF",
+                "Synopsis": "Sign off.",
+                "OriginalAirdate": 1129161600,
+                "SeriesID": "C480440ENJNJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C480440ENJNJY.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "SIGN OFF",
+                "Synopsis": "Sign off.",
+                "OriginalAirdate": 1129161600,
+                "SeriesID": "C480440ENJNJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C480440ENJNJY.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "SIGN OFF",
+                "Synopsis": "Sign off.",
+                "OriginalAirdate": 1129161600,
+                "SeriesID": "C480440ENJNJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C480440ENJNJY.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "SIGN OFF",
+                "Synopsis": "Sign off.",
+                "OriginalAirdate": 1129161600,
+                "SeriesID": "C480440ENJNJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C480440ENJNJY.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "10.1",
+        "GuideName": "KOPBDT",
+        "Affiliate": "PBS",
+        "ImageURL": "https://img.hdhomerun.com/channels/US19609.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "J Schwanke's Life in Bloom",
+                "EpisodeNumber": "S01E12",
+                "EpisodeTitle": "Terrariums: Life Under Glass",
+                "Synopsis": "Terrarium-inspired recipes, crafts and entertaining arrangements.",
+                "OriginalAirdate": 1560729600,
+                "SeriesID": "C16643471ENJ46J",
+                "ImageURL": "https://img.hdhomerun.com/titles/C16643471ENJ46J.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "Spatchcock Funk",
+                "EpisodeNumber": "S03E01",
+                "EpisodeTitle": "The Morning After",
+                "Synopsis": "Dog hair (cocktail); kimchi potatoes; the \"Boss Breakfast Sandwich\"; French toast bread pudding.",
+                "OriginalAirdate": 1775520000,
+                "SeriesID": "C26690059EN8F1C",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26690059EN8F1C.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Christopher Kimball's Milk Street Television",
+                "EpisodeNumber": "S09E15",
+                "EpisodeTitle": "Backroads Romania",
+                "Synopsis": "Recipes for Romanian meatball soup, Romanian baked polenta with sour cream and cheese and Romanian moussaka.",
+                "OriginalAirdate": 1765584000,
+                "SeriesID": "C14396903ENONEV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C14396903ENONEV.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Joy of Painting With Nicholas Hankins: Bob Ross' Unfinished Season",
+                "EpisodeNumber": "S01E03",
+                "EpisodeTitle": "Moonlit Serenade",
+                "Synopsis": "A gnarled old tree adorned with Spanish moss stands over a moonlit stream in a moody landscape.",
+                "OriginalAirdate": 1713139200,
+                "SeriesID": "C26874526ENMHN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26874526ENMHN9.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Joy of Painting With Nicholas Hankins: Bob Ross' Unfinished Season",
+                "EpisodeNumber": "S02E10",
+                "EpisodeTitle": "Appalachian Atmospheres",
+                "Synopsis": "A bright, late summer afternoon in the foothills of the Appalachian Mountains.",
+                "OriginalAirdate": 1756771200,
+                "SeriesID": "C26874526ENMHN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26874526ENMHN9.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Donkey Hodie",
+                "EpisodeNumber": "S02E04",
+                "EpisodeTitle": "Feelings Detectives; Clyde's Cloudy Day",
+                "Synopsis": "Duck Duck has a big feeling, but she doesn't know what it is; Clyde feels sad, so the pals give him time to feel better.",
+                "OriginalAirdate": 1692230400,
+                "SeriesID": "C19647832EN1387",
+                "ImageURL": "https://img.hdhomerun.com/titles/C19647832EN1387.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Rosie's Rules",
+                "EpisodeNumber": "S01E04",
+                "EpisodeTitle": "Movie Night; Rosie's Seashell Museum",
+                "Synopsis": "Rosie wants Javi's popcorn for family movie night, so she tries to find the perfect trade; Rosie makes a seashell museum at the beach.",
+                "OriginalAirdate": 1665014400,
+                "SeriesID": "C22744932ENOGRU",
+                "ImageURL": "https://img.hdhomerun.com/titles/C22744932ENOGRU.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Elinor Wonders Why",
+                "EpisodeNumber": "S01E06",
+                "EpisodeTitle": "Bird Song; No Need to Shout",
+                "Synopsis": "Noisy birds keep Elinor's dad awake; Elinor loses her voice just before she and her friends are supposed to sing for the class.",
+                "OriginalAirdate": 1600214400,
+                "SeriesID": "C18560222EN4WBO",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18560222EN4WBO.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Alma's Way",
+                "EpisodeNumber": "S01E14",
+                "EpisodeTitle": "Alma's Nochebuena; Three Kings Day Do-Over",
+                "Synopsis": "Alma must learn a new way to celebrate when her family's Noche Buena traditions don't go as planned; Alma decides to make a do-over gift for Junior.",
+                "OriginalAirdate": 1639353600,
+                "SeriesID": "C20485752ENJX5I",
+                "ImageURL": "https://img.hdhomerun.com/titles/C20485752ENJX5I.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "10.2",
+        "GuideName": "KOPBDT2",
+        "Affiliate": "World",
+        "ImageURL": "https://img.hdhomerun.com/channels/US40143.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Global Spirit",
+                "EpisodeNumber": "S2013E02",
+                "EpisodeTitle": "The Interspiritual Dialogue",
+                "Synopsis": "Father Thomas Keating leads a unique group of religious leaders beyond interfaith to the interspiritual dialogue.",
+                "OriginalAirdate": 1371340800,
+                "SeriesID": "C3513801ENMQBJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3513801ENMQBJ.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Global Spirit",
+                "EpisodeNumber": "S2009E02",
+                "EpisodeTitle": "The Ecstatic Experience",
+                "Synopsis": "The practice of trying to find the ecstatic state in all kinds of spiritual and religious traditions.",
+                "OriginalAirdate": 1240099200,
+                "SeriesID": "C3513801ENMQBJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3513801ENMQBJ.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Global Spirit",
+                "EpisodeNumber": "S2009E01",
+                "EpisodeTitle": "The Spiritual Quest",
+                "Synopsis": "Religious scholar Karen Armstrong and professor of Buddhist studies Dr. Robert Thurman discuss the desire to reach God as both a personal and religious phenomenon.",
+                "OriginalAirdate": 1239494400,
+                "SeriesID": "C3513801ENMQBJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3513801ENMQBJ.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "DW News",
+                "OriginalAirdate": 1036886400,
+                "SeriesID": "C642229ENLARO",
+                "ImageURL": "https://img.hdhomerun.com/titles/C642229ENLARO.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "BBC World News America",
+                "OriginalAirdate": 1770595200,
+                "SeriesID": "C24458358ENZENL",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24458358ENZENL.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "France 24",
+                "OriginalAirdate": 1175472000,
+                "SeriesID": "C8191639EN1J59",
+                "ImageURL": "https://img.hdhomerun.com/titles/C8191639EN1J59.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "NHK Newsline",
+                "OriginalAirdate": 1237161600,
+                "SeriesID": "C269690ENYF12",
+                "ImageURL": "https://img.hdhomerun.com/titles/C269690ENYF12.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "22.1",
+        "GuideName": "KPXGDT",
+        "Affiliate": "ION",
+        "ImageURL": "https://img.hdhomerun.com/channels/US44934.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "FBI",
+                "EpisodeNumber": "S04E09",
+                "EpisodeTitle": "Unfinished Business",
+                "Synopsis": "After Rina is critically wounded while heading to work with Jubal, the team makes the chilling discovery that a vengeful Vargas orchestrated the shooting from behind bars and continues to target the rest of their team and their loved ones.",
+                "OriginalAirdate": 1639440000,
+                "SeriesID": "C15528073ENFX28",
+                "ImageURL": "https://img.hdhomerun.com/titles/C15528073ENFX28.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "FBI",
+                "EpisodeNumber": "S04E10",
+                "EpisodeTitle": "Fostered",
+                "Synopsis": "As the team investigates a string of jewelry store robberies that culminate in a double murder, they uncover a connection to a 16-year-old boy trying to survive the foster care system.",
+                "OriginalAirdate": 1641254400,
+                "SeriesID": "C15528073ENFX28",
+                "ImageURL": "https://img.hdhomerun.com/titles/C15528073ENFX28.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "FBI",
+                "EpisodeNumber": "S04E11",
+                "EpisodeTitle": "Grief",
+                "Synopsis": "The team searches for an abducted college coed; Jubal has a tense encounter with Rina's mother.",
+                "OriginalAirdate": 1641859200,
+                "SeriesID": "C15528073ENFX28",
+                "ImageURL": "https://img.hdhomerun.com/titles/C15528073ENFX28.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "FBI",
+                "EpisodeNumber": "S04E12",
+                "EpisodeTitle": "Under Pressure",
+                "Synopsis": "Maggie goes undercover working in a bar to investigate an anti-government group that regularly gathers there; a single father on the periphery of the group begins to fear he's in danger of becoming collateral damage.",
+                "OriginalAirdate": 1643673600,
+                "SeriesID": "C15528073ENFX28",
+                "ImageURL": "https://img.hdhomerun.com/titles/C15528073ENFX28.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "FBI",
+                "EpisodeNumber": "S04E13",
+                "EpisodeTitle": "Pride & Prejudice",
+                "Synopsis": "When a Muslim college student and his younger brother are murdered, the team connects with the outraged imam of OA's former mosque, who insists the victims were wrongly targeted as terrorists.",
+                "OriginalAirdate": 1645488000,
+                "SeriesID": "C15528073ENFX28",
+                "ImageURL": "https://img.hdhomerun.com/titles/C15528073ENFX28.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "22.2",
+        "GuideName": "KPXGDT2",
+        "Affiliate": "BOUNCE",
+        "ImageURL": "https://img.hdhomerun.com/channels/US46113.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "In the Heat of the Night",
+                "EpisodeNumber": "S07E09",
+                "EpisodeTitle": "Every Man's Family",
+                "Synopsis": "Bubba (Alan Autry) pursues a drug dealer (Damon Pooser) while his nephew lies in a coma from a heroin overdose.",
+                "OriginalAirdate": 752889600,
+                "SeriesID": "C407203ENOOK9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C407203ENOOK9.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "In the Heat of the Night",
+                "EpisodeNumber": "S07E10",
+                "EpisodeTitle": "A Baby Called Rocket",
+                "Synopsis": "LuAnn takes in an abandoned baby found in a crack house; the welfare agency wants the child returned to its addict mother.",
+                "OriginalAirdate": 754185600,
+                "SeriesID": "C407203ENOOK9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C407203ENOOK9.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "NCIS: Los Angeles",
+                "EpisodeNumber": "S12E06",
+                "EpisodeTitle": "If the Fates Allow",
+                "Synopsis": "Before Christmas, Hetty assigns Callen the case of his former foster brother and his wife, who, upon reentry into the U.S., are framed for smuggling drugs across the border; Deeks is struggling with losing his job at NCIS.",
+                "OriginalAirdate": 1607817600,
+                "SeriesID": "C3561420EN2ETQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3561420EN2ETQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "NCIS: Los Angeles",
+                "EpisodeNumber": "S12E07",
+                "EpisodeTitle": "Overdue",
+                "Synopsis": "The NCIS team's murder investigation of a man who sold military information leads to the abduction of a doctor whose cutting-edge neurotechnology could be developed into advanced weaponry; Callen tries to have an important talk with Arkady.",
+                "OriginalAirdate": 1609632000,
+                "SeriesID": "C3561420EN2ETQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3561420EN2ETQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "NCIS: Los Angeles",
+                "EpisodeNumber": "S12E09",
+                "EpisodeTitle": "A Fait Accompli",
+                "Synopsis": "An organized crime leader tries to buy stolen defense technology; Deeks is kicked out of NCIS training only to find that Hetty has a life-changing surprise for him.",
+                "OriginalAirdate": 1610841600,
+                "SeriesID": "C3561420EN2ETQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3561420EN2ETQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "22.3",
+        "GuideName": "KPXGDT3",
+        "Affiliate": "LAFF",
+        "ImageURL": "https://img.hdhomerun.com/channels/US46114.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Last Man Standing",
+                "EpisodeNumber": "S09E18",
+                "EpisodeTitle": "Yoga and Boo-Boo",
+                "Synopsis": "Mike uses Chuck's injury as an excuse to get out of yoga class with Vanessa; Kristin and Ryan, and Mandy and Kyle each believe the other couple is jealous of their relationship.",
+                "OriginalAirdate": 1620259200,
+                "SeriesID": "C8679132EN9UT8",
+                "ImageURL": "https://img.hdhomerun.com/titles/C8679132EN9UT8.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "The Middle",
+                "EpisodeNumber": "S04E12",
+                "EpisodeTitle": "One Kid at a Time",
+                "Synopsis": "When Frankie and Mike dedicate a day to each of their children, Axl takes them to a paintball range, Sue has them do 17 separate activities and Brick wants to go to a sci-fi convention.",
+                "OriginalAirdate": 1358294400,
+                "SeriesID": "C3560344ENTHM0",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3560344ENTHM0.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "The Middle",
+                "EpisodeNumber": "S04E13",
+                "EpisodeTitle": "The Friend",
+                "Synopsis": "Frankie tries to get Mike to spend time with a new neighbor who shares his interests; Sue demands a cheer-off between the Wrestlerettes and the cheerleaders.",
+                "OriginalAirdate": 1358899200,
+                "SeriesID": "C3560344ENTHM0",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3560344ENTHM0.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "The Middle",
+                "EpisodeNumber": "S04E14",
+                "EpisodeTitle": "The Smile",
+                "Synopsis": "Frankie and Mike worry that Axl may not get a sports scholarship; Sue's school science project involves smiling; Brick wants an iPad.",
+                "OriginalAirdate": 1360108800,
+                "SeriesID": "C3560344ENTHM0",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3560344ENTHM0.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "The Middle",
+                "EpisodeNumber": "S04E16",
+                "EpisodeTitle": "Winners and Losers",
+                "Synopsis": "Frankie is worried when Brick decides to go on a three-day school trip to Chicago; Sue wants to know if Darrin, one of Axl's friends, has feelings for her.",
+                "OriginalAirdate": 1361318400,
+                "SeriesID": "C3560344ENTHM0",
+                "ImageURL": "https://img.hdhomerun.com/titles/C3560344ENTHM0.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Home Improvement",
+                "EpisodeNumber": "S06E24",
+                "EpisodeTitle": "Taps",
+                "Synopsis": "Jill (Patricia Richardson) endures a family tragedy and is overcome with guilt. Guest star Polly Holliday.",
+                "OriginalAirdate": 863481600,
+                "SeriesID": "C183934EN33HF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183934EN33HF.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Home Improvement",
+                "EpisodeNumber": "S06E25",
+                "EpisodeTitle": "The Kiss & the Kiss-Off",
+                "Synopsis": "Tim asks former \"Tool Time\" girl Lisa to return to the show temporarily but neglects to consult with Heidi.",
+                "OriginalAirdate": 864086400,
+                "SeriesID": "C183934EN33HF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183934EN33HF.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Home Improvement",
+                "EpisodeNumber": "S07E01",
+                "EpisodeTitle": "Quest for Fire",
+                "Synopsis": "The Taylors look forward to their annual summer getaway, each for different reasons. With Tim Allen and Patricia Richardson.",
+                "OriginalAirdate": 874972800,
+                "SeriesID": "C183934EN33HF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183934EN33HF.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Home Improvement",
+                "EpisodeNumber": "S07E02",
+                "EpisodeTitle": "Clash of the Taylors",
+                "Synopsis": "When Randy writes an article for the school paper disclosing Binford Tools' poor environmental record, Tim feels flabbergasted.",
+                "OriginalAirdate": 875577600,
+                "SeriesID": "C183934EN33HF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183934EN33HF.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "32.1",
+        "GuideName": "KRCWDT",
+        "Affiliate": "CW",
+        "ImageURL": "https://img.hdhomerun.com/channels/US34621.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "The Jennifer Hudson Show",
+                "EpisodeNumber": "S05E61",
+                "Synopsis": "Jenna Fischer (movie \"Nimrods\"); authors Martin Luther King III and Arndrea Waters King (\"Happiness vs. Fulfillment: The Lie You've Been Sold and the Choice That Changes Everything\").",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C21805903EN5AR8",
+                "ImageURL": "https://img.hdhomerun.com/titles/C21805903EN5AR8.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "The Steve Wilkos Show",
+                "EpisodeNumber": "S16E49",
+                "EpisodeTitle": "You Just Got Married: Why Are You on My Show?",
+                "Synopsis": "After Ronald moved more than 2,000 miles to be with her, Alexis finds a condom in their garage and questions whom she really married; Julio suspects that new husband Jamie is cheating and has him on lockdown.",
+                "OriginalAirdate": 1674172800,
+                "SeriesID": "C185706ENDO6N",
+                "ImageURL": "https://img.hdhomerun.com/titles/C185706ENDO6N.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Scrabble",
+                "EpisodeNumber": "S01E09",
+                "OriginalAirdate": 1789603200,
+                "SeriesID": "C33793079ENTV48",
+                "ImageURL": "https://img.hdhomerun.com/titles/C33793079ENTV48.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "Trivial Pursuit",
+                "EpisodeNumber": "S01E69",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C33793119EN1OI4",
+                "ImageURL": "https://img.hdhomerun.com/titles/C33793119EN1OI4.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796947200,
+                "First": 1,
+                "Title": "The Lars Larson Show",
+                "OriginalAirdate": 1093305600,
+                "SeriesID": "C946620ENZLYS",
+                "ImageURL": "https://img.hdhomerun.com/titles/C946620ENZLYS.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "32.3",
+        "GuideName": "KRCWDT3",
+        "Affiliate": "GRIT",
+        "ImageURL": "https://img.hdhomerun.com/channels/US70502.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Death Valley Days",
+                "EpisodeNumber": "S09E30",
+                "EpisodeTitle": "A General Without a Cause",
+                "Synopsis": "A female patriot meets a man helping an invasion of Mexico.",
+                "SeriesID": "C364553ENRT4I",
+                "ImageURL": "https://img.hdhomerun.com/titles/C364553ENRT4I.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "Zane Grey Theatre",
+                "EpisodeNumber": "S03E26",
+                "EpisodeTitle": "The Sunrise Gun",
+                "Synopsis": "A disabled gunfighter uses his son to exact revenge.",
+                "SeriesID": "C534468ENIAUV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C534468ENIAUV.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Zane Grey Theatre",
+                "EpisodeNumber": "S03E27",
+                "EpisodeTitle": "Checkmate",
+                "Synopsis": "A bank teller and a female doctor find themselves caught up in robbery and murder.",
+                "SeriesID": "C534468ENIAUV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C534468ENIAUV.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Bat Masterson",
+                "EpisodeNumber": "S01E20",
+                "EpisodeTitle": "Battle of the Pass",
+                "Synopsis": "Mace Pomeroy offers Bat a small fortune to command his forces in his railroad war against Gen. Moran.",
+                "SeriesID": "C337723EN87EV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C337723EN87EV.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Bat Masterson",
+                "EpisodeNumber": "S01E21",
+                "EpisodeTitle": "Marked Deck",
+                "Synopsis": "After bully Dan Morgan cheats Bat in a poker game, Bat executes a bold plan to retrieve his money and settle scores for other victims as well.",
+                "SeriesID": "C337723EN87EV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C337723EN87EV.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Tales of Wells Fargo",
+                "EpisodeNumber": "S04E05",
+                "EpisodeTitle": "The Stage Line",
+                "Synopsis": "Hardie's curious when a successful stage-line owner suddenly decides to sell out, at a very low price.",
+                "SeriesID": "C528489EN93DY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C528489EN93DY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Tales of Wells Fargo",
+                "EpisodeNumber": "S04E07",
+                "EpisodeTitle": "Double Reverse",
+                "Synopsis": "Hardie meets a woman whose estranged husband is a wanted outlaw.",
+                "SeriesID": "C528489EN93DY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C528489EN93DY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Tales of Wells Fargo",
+                "EpisodeNumber": "S04E04",
+                "EpisodeTitle": "The Jackass",
+                "Synopsis": "Hardie is called to investigate when a rash of robberies occurs at Leadville, but his arrival is less than auspicious when he's relieved of his wallet and gun by an old woman who robs the stage.",
+                "SeriesID": "C528489EN93DY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C528489EN93DY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Tales of Wells Fargo",
+                "EpisodeNumber": "S04E17",
+                "EpisodeTitle": "Cole Younger",
+                "Synopsis": "An outlaw and his gang take refuge in a house where Hardie is baby-sitting.",
+                "SeriesID": "C528489EN93DY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C528489EN93DY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.1",
+        "GuideName": "KPMECD",
+        "Affiliate": "METVN",
+        "ImageURL": "https://img.hdhomerun.com/channels/US92461.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Hawaii Five-O",
+                "EpisodeNumber": "S11E10",
+                "EpisodeTitle": "Why Won't Linda Die?",
+                "Synopsis": "The hit-and-run death of a Canadian businessman registered under an assumed name puzzles McGarrett; guest Sharon Farrell.",
+                "OriginalAirdate": 282441600,
+                "SeriesID": "C184000EN6K33",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184000EN6K33.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "The Waltons",
+                "EpisodeNumber": "S01E24",
+                "EpisodeTitle": "An Easter Story",
+                "Synopsis": "The faith of the Walton family is sorely tried when Olivia contracts polio, and the doctor says that she may never walk again.",
+                "OriginalAirdate": 104025600,
+                "SeriesID": "C184293EN8QH7",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184293EN8QH7.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Gunsmoke",
+                "EpisodeNumber": "S01E20",
+                "EpisodeTitle": "Reunion '78",
+                "Synopsis": "A witness's refusal to testify means that an innocent cowboy will hang for killing a man in self-defense.",
+                "SeriesID": "C184305ENO124",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184305ENO124.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Gunsmoke",
+                "EpisodeNumber": "S01E21",
+                "EpisodeTitle": "Helping Hand",
+                "Synopsis": "A belligerent young man tries to make a name for himself by challenging Matt to a street fight.",
+                "SeriesID": "C184305ENO124",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184305ENO124.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Bonanza",
+                "EpisodeNumber": "S08E25",
+                "EpisodeTitle": "Joe Cartwright, Detective",
+                "Synopsis": "Inspired by detective novels, Little Joe tries to prove two strangers are planning to rob the Virginia City bank.",
+                "SeriesID": "C184115ENF9EL",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184115ENF9EL.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "The Rifleman",
+                "EpisodeNumber": "S03E17",
+                "EpisodeTitle": "The Long Trek",
+                "Synopsis": "Long Trek - Lucas and Marshall Torrance run into trouble transporting a captured killer back to face trial.",
+                "SeriesID": "C510365ENNX9D",
+                "ImageURL": "https://img.hdhomerun.com/titles/C510365ENNX9D.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "The Rifleman",
+                "EpisodeNumber": "S03E18",
+                "EpisodeTitle": "The Actress",
+                "Synopsis": "A dying friend asks Lucas to fetch his wife.",
+                "SeriesID": "C510365ENNX9D",
+                "ImageURL": "https://img.hdhomerun.com/titles/C510365ENNX9D.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.2",
+        "GuideName": "STARTP",
+        "ImageURL": "https://img.hdhomerun.com/channels/US109455.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Murder, She Wrote",
+                "EpisodeNumber": "S05E03",
+                "EpisodeTitle": "Mr. Penroy's Vacation",
+                "Synopsis": "Jessica investigates when bodies start turning up in the Apple-tree sisters' (Joan Leslie, Teresa Wright) house and garden.",
+                "OriginalAirdate": 594777600,
+                "SeriesID": "C184149ENSP6Y",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184149ENSP6Y.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Cold Case",
+                "EpisodeNumber": "S06E16",
+                "EpisodeTitle": "Jackals",
+                "Synopsis": "A newfound photo of a murdered 17-year-old on the back of a motorcycle indicates her connection to a notorious gang and prompts the team to reopen the 1976 case.",
+                "OriginalAirdate": 1236470400,
+                "SeriesID": "C184927ENCI3F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184927ENCI3F.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Cold Case",
+                "EpisodeNumber": "S06E17",
+                "EpisodeTitle": "Officer Down",
+                "Synopsis": "The team searches for the person who shot Jeffries and the elderly owner of a local convenience store.",
+                "OriginalAirdate": 1237075200,
+                "SeriesID": "C184927ENCI3F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184927ENCI3F.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Cold Case",
+                "EpisodeNumber": "S06E18",
+                "EpisodeTitle": "Mind Games",
+                "Synopsis": "The team tries to figure out if a homeless paranoid schizophrenic killed his former psychiatrist in 2004 before fully losing his grip on reality.",
+                "OriginalAirdate": 1237680000,
+                "SeriesID": "C184927ENCI3F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184927ENCI3F.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Cold Case",
+                "EpisodeNumber": "S06E19",
+                "EpisodeTitle": "Libertyville",
+                "Synopsis": "New evidence prompts the team to re-examine the 1958 murder of a newlywed Ivy League grad (Johnathon Schaech) who led the charge for developing suburban communities with affordable housing outside Philadelphia.",
+                "OriginalAirdate": 1238284800,
+                "SeriesID": "C184927ENCI3F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184927ENCI3F.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.3",
+        "GuideName": "MVIES",
+        "ImageURL": "https://img.hdhomerun.com/channels/US81275.png",
+        "Guide": [
+            {
+                "StartTime": 1796928600,
+                "EndTime": 1796936400,
+                "Title": "Party Girl",
+                "Synopsis": "Deft lawyer Thomas Farrell (Robert Taylor) has found himself a role successfully defending the crooked goons of crime boss Rico Angelo (Lee J. Cobb). When Thomas meets glamorous dancer Vicki Gaye (Cyd Charisse), he falls in love with her. Vicki makes Thomas realize that he should stop representing criminals, and he tries to break ties with Angelo. However, the mobster will not let Thomas free and kidnaps Vicki in order to keep the lawyer in his employ. (2.5/4.0)",
+                "SeriesID": "MV000154300000",
+                "ImageURL": "https://img.hdhomerun.com/titles/MV000154300000.jpg",
+                "PosterURL": "https://img.hdhomerun.com/posters/MV000154300000.jpg",
+                "Filter": [
+                    "Movies",
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796943900,
+                "Title": "The Fallen Sparrow",
+                "Synopsis": "Imprisoned during the Spanish Civil War, John \"Kit\" McKittrick (John Garfield) is released when a New York City policeman pulls some strings. Upon returning to America, McKittrick hears that a friend has committed suicide, and he begins to smell a rat. During his investigation, McKittrick questions three beautiful women, one of whom has a tie to his refugee past. Pursued by Nazi operatives, McKittrick learns of the death of another friend, and begins to suspect the dark Dr. Skaas. (3.5/4.0)",
+                "SeriesID": "MV000027400000",
+                "ImageURL": "https://img.hdhomerun.com/titles/MV000027400000.jpg",
+                "PosterURL": "https://img.hdhomerun.com/posters/MV000027400000.jpg",
+                "Filter": [
+                    "Movies"
+                ]
+            },
+            {
+                "StartTime": 1796943900,
+                "EndTime": 1796950800,
+                "Title": "You Only Live Once",
+                "Synopsis": "Joan Graham (Sylvia Sidney) works as the secretary to the public defender. Unfortunately, she's fallen madly in love with a criminal by the name of Eddie Taylor (Henry Fonda). Convinced that Eddie is a good man with bad luck, she pulls some strings and gets Eddie released from prison early. The two get married, but while Eddie tries to fly right, he soon discovers he can't change his nature. His past comes knocking at their door, and the couple is forced to go into hiding. (3.5/4.0)",
+                "SeriesID": "MV000033630000",
+                "ImageURL": "https://img.hdhomerun.com/titles/MV000033630000.jpg",
+                "PosterURL": "https://img.hdhomerun.com/posters/MV000033630000.jpg",
+                "Filter": [
+                    "Movies",
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.4",
+        "GuideName": "CATCHYC",
+        "Affiliate": "CATCHYC",
+        "ImageURL": "https://img.hdhomerun.com/channels/US91415.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Laverne & Shirley",
+                "EpisodeNumber": "S07E22",
+                "EpisodeTitle": "Perfidy in Blue",
+                "Synopsis": "Shirley has a nightmare after lying to Laverne about the purse she borrowed then lost.",
+                "OriginalAirdate": 389923200,
+                "SeriesID": "C184330EN4VB8",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184330EN4VB8.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "The Love Boat",
+                "EpisodeNumber": "S05E19",
+                "EpisodeTitle": "Wife for Wilfred; Girl Who Stood Still; His Girls Fridays",
+                "Synopsis": "A man offers the crew $10,000 to find him a wife; a girl must confront her former love; a man tries to dump his assistant for a blonde.",
+                "OriginalAirdate": 382406400,
+                "SeriesID": "C184206EN55F4",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184206EN55F4.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "The Love Boat",
+                "EpisodeNumber": "S05E20",
+                "EpisodeTitle": "New York A.C.; Live It Up; All's Affair in Love & War",
+                "Synopsis": "Three men (Edd Byrnes, Fabian, Bobby Sherman) plan to avoid love; Stubing changes his behavior; a married man's mistress takes a stand.",
+                "OriginalAirdate": 383011200,
+                "SeriesID": "C184206EN55F4",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184206EN55F4.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "The Beverly Hillbillies",
+                "EpisodeNumber": "S05E28",
+                "EpisodeTitle": "Delovely and Scruggs",
+                "Synopsis": "Lester Flatt and Earl Scruggs revisit the Clampetts.",
+                "SeriesID": "C184307ENN02U",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184307ENN02U.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "The Beverly Hillbillies",
+                "EpisodeNumber": "S05E29",
+                "EpisodeTitle": "The Little Monster",
+                "Synopsis": "Mr. Drysdale's 11-year-old nephew swindles the Clampetts out of all their valuable art objects.",
+                "SeriesID": "C184307ENN02U",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184307ENN02U.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Mama's Family",
+                "EpisodeNumber": "S04E03",
+                "EpisodeTitle": "The Key to the Crime",
+                "Synopsis": "Iola and Mama set out to prove that Vint isn't Raytown's serial burglar.",
+                "OriginalAirdate": 560822400,
+                "SeriesID": "C436833ENM501",
+                "ImageURL": "https://img.hdhomerun.com/titles/C436833ENM501.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Mama's Family",
+                "EpisodeNumber": "S04E04",
+                "EpisodeTitle": "Breaking Up Is Hard to Do",
+                "Synopsis": "Even though Naomi and Vint separate, they must continue to live with Mama.",
+                "OriginalAirdate": 561427200,
+                "SeriesID": "C436833ENM501",
+                "ImageURL": "https://img.hdhomerun.com/titles/C436833ENM501.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.5",
+        "GuideName": "METVPLS",
+        "ImageURL": "https://img.hdhomerun.com/channels/US119266.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "Hart to Hart",
+                "EpisodeNumber": "S05E05",
+                "EpisodeTitle": "Harts and Hounds",
+                "Synopsis": "The Harts' probe of a philandering British husband leaves them playing the \"fox\" in a deadly hunt.",
+                "OriginalAirdate": 436492800,
+                "SeriesID": "C184377ENCQMI",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184377ENCQMI.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Diagnosis Murder",
+                "EpisodeNumber": "S05E04",
+                "EpisodeTitle": "Deadly Games",
+                "Synopsis": "Mark sets out to discover who tried to kill a high-profile millionairess only to learn that she was not the intended victim.",
+                "OriginalAirdate": 876355200,
+                "SeriesID": "C184251ENYEVQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184251ENYEVQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Diagnosis Murder",
+                "EpisodeNumber": "S05E05",
+                "EpisodeTitle": "Slam-Dunk Dead",
+                "Synopsis": "Mark (Dick Van Dyke) attempts to solve the murder of a famous basketball player. Ken Howard, Malik Sealy and Pooh Richardson guest star.",
+                "OriginalAirdate": 876960000,
+                "SeriesID": "C184251ENYEVQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184251ENYEVQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Fantasy Island",
+                "EpisodeNumber": "S06E11",
+                "EpisodeTitle": "The Songwriter; Queen of the Soaps",
+                "Synopsis": "A man (David Cassidy) seeks his grandfather's unseen songs; an actress' (Susan Lucci) soap-opera character possesses her.",
+                "OriginalAirdate": 412041600,
+                "SeriesID": "C188600ENY648",
+                "ImageURL": "https://img.hdhomerun.com/titles/C188600ENY648.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Charlie's Angels",
+                "EpisodeNumber": "S05E08",
+                "EpisodeTitle": "Moonshinin' Angels",
+                "Synopsis": "The Angels try to prevent a profit-hungry New York businessman from setting two whiskey-running families at war with each other.",
+                "OriginalAirdate": 349142400,
+                "SeriesID": "C184008ENL4NE",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184008ENL4NE.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.6",
+        "GuideName": "STRY",
+        "ImageURL": "https://img.hdhomerun.com/channels/US122968.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796936400,
+                "Title": "Biography: The Trump Dynasty",
+                "EpisodeNumber": "S01E01",
+                "EpisodeTitle": "Part 1: New Frontiers",
+                "Synopsis": "Donald Trump's father was a middle income home builder, but Donald wanted more; he chose to take his family's dynasty to the next level by building high-end real estate in Queens, culminating with the building of the iconic Trump Tower in 1979.",
+                "OriginalAirdate": 1551052800,
+                "SeriesID": "C16472745ENHD0E",
+                "ImageURL": "https://img.hdhomerun.com/titles/C16472745ENHD0E.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796943600,
+                "Title": "Biography: The Trump Dynasty",
+                "EpisodeNumber": "S01E02",
+                "EpisodeTitle": "Part 2: High Roller",
+                "Synopsis": "When Donald Trump sets out to become the world's most famous developer, it pushes his family business and personal relationships to the brink.",
+                "OriginalAirdate": 1551139200,
+                "SeriesID": "C16472745ENHD0E",
+                "ImageURL": "https://img.hdhomerun.com/titles/C16472745ENHD0E.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796950800,
+                "Title": "Biography: The Trump Dynasty",
+                "EpisodeNumber": "S01E03",
+                "EpisodeTitle": "Part 3: The Trump Show",
+                "Synopsis": "An orchestrated comeback launches Donald Trump's rise as TV celebrity, international brander and political firebrand.",
+                "OriginalAirdate": 1551225600,
+                "SeriesID": "C16472745ENHD0E",
+                "ImageURL": "https://img.hdhomerun.com/titles/C16472745ENHD0E.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.7",
+        "GuideName": "HERICNP",
+        "ImageURL": "https://img.hdhomerun.com/channels/US102733.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "Title": "The A-Team",
+                "EpisodeNumber": "S04E11",
+                "EpisodeTitle": "The Doctor Is Out",
+                "Synopsis": "The team journeys to a South American jungle to rescue Murdock's kidnapped therapist (Richard Anderson); guest Jeannetta Arnette.",
+                "OriginalAirdate": 503020800,
+                "SeriesID": "C183930EN65W9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183930EN65W9.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "Without a Trace",
+                "EpisodeNumber": "S04E06",
+                "EpisodeTitle": "Viuda Negra",
+                "Synopsis": "Jack and Danny head to Mexico to find a wealthy American vacationer who was abducted at gunpoint in front of his new wife (Alex Kingston).",
+                "OriginalAirdate": 1130976000,
+                "SeriesID": "C184825ENSPHY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184825ENSPHY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Without a Trace",
+                "EpisodeNumber": "S04E07",
+                "EpisodeTitle": "The Innocents",
+                "Synopsis": "The team tries to locate a missing man by searching for a child featured in an abundance of child porn photos found in the man's home.",
+                "OriginalAirdate": 1131580800,
+                "SeriesID": "C184825ENSPHY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184825ENSPHY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Without a Trace",
+                "EpisodeNumber": "S04E08",
+                "EpisodeTitle": "A Day in the Life",
+                "Synopsis": "The parents of a missing teenager ride an emotional roller coaster as the team tries to find the boy.",
+                "OriginalAirdate": 1132185600,
+                "SeriesID": "C184825ENSPHY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184825ENSPHY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Without a Trace",
+                "EpisodeNumber": "S04E09",
+                "EpisodeTitle": "Freefall",
+                "Synopsis": "Jack's friend disappears after leaving a guilt-ridden message about the murder of his partner earlier that evening.",
+                "OriginalAirdate": 1132790400,
+                "SeriesID": "C184825ENSPHY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184825ENSPHY.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.8",
+        "GuideName": "DABLP",
+        "ImageURL": "https://img.hdhomerun.com/channels/US112158.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Everybody Hates Chris",
+                "EpisodeNumber": "S02E01",
+                "EpisodeTitle": "Everybody Hates Rejection",
+                "Synopsis": "Rochelle hosts a neighborhood-watch meeting after someone steals Julius' truck, but her neighbor Louise (Whoopi Goldberg) thinks she would make a better block captain than Rochelle.",
+                "OriginalAirdate": 1159660800,
+                "SeriesID": "C185137ENGVWJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C185137ENGVWJ.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "The Game",
+                "EpisodeNumber": "S01E19",
+                "EpisodeTitle": "The Big Chill",
+                "Synopsis": "Tasha's boyfriend (Rocky Carroll) confronts her about her aggressive attitude; Melanie's late-night study session causes problems with Derwin.",
+                "OriginalAirdate": 1177286400,
+                "SeriesID": "C185241EN4CUC",
+                "ImageURL": "https://img.hdhomerun.com/titles/C185241EN4CUC.jpg",
+                "Filter": [
+                    "Comedy",
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "The Game",
+                "EpisodeNumber": "S01E20",
+                "EpisodeTitle": "The Many Lies of Derwin Davis",
+                "Synopsis": "Derwin must take Melanie to actress Drew Sidora's video-release party; Kelly and Tasha continue to grow in their work relationship; Jason struggles with parenting.",
+                "OriginalAirdate": 1177891200,
+                "SeriesID": "C185241EN4CUC",
+                "ImageURL": "https://img.hdhomerun.com/titles/C185241EN4CUC.jpg",
+                "Filter": [
+                    "Comedy",
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "The Wayans Bros.",
+                "EpisodeNumber": "S05E20",
+                "EpisodeTitle": "Dream Girl",
+                "Synopsis": "When pop star Sasha (guest star Paula Abdul) visits, Shawn's (Shawn Wayans) laid-back demeanor triumphs over Marlon's (Marlon Wayans) excessive enthusiasm.",
+                "OriginalAirdate": 925948800,
+                "SeriesID": "C184432ENXNMJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184432ENXNMJ.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "The Wayans Bros.",
+                "EpisodeNumber": "S05E21",
+                "EpisodeTitle": "Three on a Couch",
+                "Synopsis": "Shawn (Shawn Wayans) feels unsuccessful after an encounter with an old friend (guest star Ski-Ter Jones); Marlon and Pops (Marlon Wayans, John Witherspoon) recall bad memories.",
+                "OriginalAirdate": 926553600,
+                "SeriesID": "C184432ENXNMJ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184432ENXNMJ.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Martin",
+                "EpisodeNumber": "S03E27",
+                "EpisodeTitle": "Love Is a Beach",
+                "Synopsis": "Martin and Gina escape the pandemonium at home and finally have the perfect wedding ceremony.",
+                "OriginalAirdate": 800755200,
+                "SeriesID": "C184025ENEY3B",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184025ENEY3B.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Martin",
+                "EpisodeNumber": "S04E01",
+                "EpisodeTitle": "Martin in the Corner Pocket",
+                "Synopsis": "The newly married Martin (Martin Lawrence) defies Gina (Tisha Campbell) and goes out for a night of pool with the guys.",
+                "OriginalAirdate": 810604800,
+                "SeriesID": "C184025ENEY3B",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184025ENEY3B.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Living Single",
+                "EpisodeNumber": "S04E08",
+                "EpisodeTitle": "School's Out Forever",
+                "Synopsis": "Kyle attends his high-school reunion and confronts the school bully, who is leading a rather grim existence.",
+                "OriginalAirdate": 847324800,
+                "SeriesID": "C184094EN5OIH",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184094EN5OIH.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Living Single",
+                "EpisodeNumber": "S04E09",
+                "EpisodeTitle": "Do You Take This Man's Wallet?",
+                "Synopsis": "Regine coordinates her ex-boyfriend's wedding and becomes convinced he is marrying the wrong woman.",
+                "OriginalAirdate": 847929600,
+                "SeriesID": "C184094EN5OIH",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184094EN5OIH.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.9",
+        "GuideName": "WEST",
+        "ImageURL": "https://img.hdhomerun.com/channels/US193653.png",
+        "Guide": [
+            {
+                "StartTime": 1796928300,
+                "EndTime": 1796934600,
+                "Title": "The Virginian",
+                "EpisodeNumber": "S07E03",
+                "EpisodeTitle": "The Orchard",
+                "Synopsis": "A rancher (Burgess Meredith) trying to rebuild a herd deals with one son's (Brandon de Wilde) advice to farm and the other's (Ben Murphy) irresponsibility; guests Tyne Daly, William Windom.",
+                "SeriesID": "C512143ENNMWQ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C512143ENNMWQ.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796938200,
+                "Title": "Laredo",
+                "EpisodeNumber": "S01E13",
+                "EpisodeTitle": "The Pride of the Rangers",
+                "Synopsis": "Cooper and Riley persuade a fellow ranger to step into the boxing ring with the self-appointed heavyweight champ of the Southwest.",
+                "SeriesID": "C423730ENR5NN",
+                "ImageURL": "https://img.hdhomerun.com/titles/C423730ENR5NN.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Gunsmoke",
+                "EpisodeNumber": "S03E11",
+                "EpisodeTitle": "Fingered",
+                "Synopsis": "A man faces lynching after his second wife vanishes just like his first one did.",
+                "SeriesID": "C184305ENO124",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184305ENO124.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Gunsmoke",
+                "EpisodeNumber": "S13E20",
+                "EpisodeTitle": "Hill Girl",
+                "Synopsis": "A backwoods girl hitches a ride into Dodge and her bullying brothers follow.",
+                "SeriesID": "C184305ENO124",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184305ENO124.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Gunsmoke",
+                "EpisodeNumber": "S13E21",
+                "EpisodeTitle": "Gunrunners",
+                "Synopsis": "A trapper pursues the five Army deserters who beat his adopted Indian son and left him to die.",
+                "SeriesID": "C184305ENO124",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184305ENO124.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "41.10",
+        "GuideName": "KPMED10",
+        "Affiliate": "MeTV Toons",
+        "ImageURL": "https://img.hdhomerun.com/channels/US217708.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796936400,
+                "Title": "House of Hanna-Barbera",
+                "Synopsis": "Back-to-back classic cartoons from the legendary Hanna-Barbera animation studios.",
+                "OriginalAirdate": 1739750400,
+                "SeriesID": "C29436109ENSETU",
+                "ImageURL": "https://img.hdhomerun.com/titles/C29436109ENSETU.jpg",
+                "Filter": [
+                    "Comedy"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "Title": "Popeye and Pals",
+                "OriginalAirdate": 1609545600,
+                "SeriesID": "C19292211ENMHOH",
+                "ImageURL": "https://img.hdhomerun.com/titles/C19292211ENMHOH.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "The Woody Woodpecker and Casper Hour",
+                "OriginalAirdate": 1793059200,
+                "SeriesID": "C34287125ENXMMF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C34287125ENXMMF.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "The All-New Super Friends Hour",
+                "EpisodeTitle": "The Monster of Dr. Droid; Vandals; Super Friends vs. Super Friends",
+                "Synopsis": "Doctor Droid creates an android powered by the brainwaves of a mouse; the Wonder Twins, Zan and Jayna, attempt to save a pair of teenagers; the Super Friends are captured by an emperor in the underwater kingdom of Oceania.",
+                "OriginalAirdate": 245116800,
+                "SeriesID": "C496445ENJVXL",
+                "ImageURL": "https://img.hdhomerun.com/titles/C496445ENJVXL.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "102.1",
+        "GuideName": "KATUDT",
+        "Affiliate": "ABC",
+        "ImageURL": "https://img.hdhomerun.com/channels/US20292.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "Live with Kelly and Mark",
+                "EpisodeNumber": "S05E67",
+                "EpisodeTitle": "Shopping Day at Live; Live's Holiday Checklist",
+                "Synopsis": "Actor Simu Liu (Marvel Studios' \"Avengers: Doomsday\"); \"Shopping Day at Live\" with Shannon Doherty; Live's Holiday Checklist continues with Amy Goodman.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C24324378ENE2OF",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24324378ENE2OF.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "First": 1,
+                "Title": "GMA3",
+                "EpisodeNumber": "S07E58",
+                "Synopsis": "Actress Danica McKellar; spinal cord injury survivor Fergus Farrell; directors David Austin and Andy Morahan; actors Tom Hiddleston and Hayley Atwell; Deals & Steals with Tory Johnson.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18453378ENHMJK",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18453378ENHMJK.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "General Hospital",
+                "EpisodeNumber": "S64E66",
+                "Synopsis": "Carly pleads with Sonny and Jason; Anna fears for Valentin; Willow and Brook Lynn trade accusations; Jude makes a risky move; Nina gets a surprise visitor.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183893EN858V",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183893EN858V.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E121",
+                "EpisodeTitle": "Ezra Frech",
+                "Synopsis": "Ezra Frech joins Drew to recap his winning season on \"Dancing With the Stars.\"",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "The Drew Barrymore Show",
+                "EpisodeNumber": "S07E122",
+                "EpisodeTitle": "Jennette McCurdy; Rick Springfield",
+                "Synopsis": "Jennette McCurdy tells Drew about her new guided journal, \"The Examined Year\"; Rick Springfield sits down with Valerie Bertinelli.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C18629596ENT06O",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18629596ENT06O.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Jeopardy!",
+                "EpisodeNumber": "S42E64",
+                "OriginalAirdate": 1764806400,
+                "SeriesID": "C184056EN6FJY",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184056EN6FJY.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "First": 1,
+                "Title": "KATU News First at 3:30P",
+                "OriginalAirdate": 1774828800,
+                "SeriesID": "C32486483ENTJ4H",
+                "ImageURL": "https://img.hdhomerun.com/titles/C32486483ENTJ4H.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "106.1",
+        "GuideName": "KOINDT",
+        "Affiliate": "CBS",
+        "ImageURL": "https://img.hdhomerun.com/channels/US21722.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "The Young and the Restless",
+                "EpisodeNumber": "S54E44",
+                "Synopsis": "Billy grills Chelsea for intel; Michael shares bad news with Lily; Adam crosses the line with Sally; Phyllis voices her concerns about Daniel and Audra.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183904ENCEVM",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183904ENCEVM.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "First": 1,
+                "Title": "KOIN 6 News at Noon",
+                "OriginalAirdate": 935971200,
+                "SeriesID": "C754741EN3LJ3",
+                "ImageURL": "https://img.hdhomerun.com/titles/C754741EN3LJ3.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "First": 1,
+                "Title": "The Bold and the Beautiful",
+                "EpisodeNumber": "S40E66",
+                "Synopsis": "Ridge suspects that something is amiss; Sheila makes a confession.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183907EN8LPW",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183907EN8LPW.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "Beyond the Gates",
+                "EpisodeNumber": "S02E227",
+                "Synopsis": "Vanessa clashes with Deanna and Donnell; Hayley defends herself to Kat and Ted; Kat expresses her concerns about her relationship; Joey intimidates Hayley; Dani confronts Bill about their past; Naomi encourages Jacob not to give up.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C28339808ENEX1K",
+                "ImageURL": "https://img.hdhomerun.com/titles/C28339808ENEX1K.jpg",
+                "Filter": [
+                    "Drama"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "The 700 Club",
+                "EpisodeNumber": "S2026E248",
+                "Synopsis": "Amazing stories of people who have experienced God's blessings.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C183995ENHIY2",
+                "ImageURL": "https://img.hdhomerun.com/titles/C183995ENHIY2.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "KOIN 6 News at 3pm",
+                "OriginalAirdate": 1789430400,
+                "SeriesID": "C34119015ENIXVS",
+                "ImageURL": "https://img.hdhomerun.com/titles/C34119015ENIXVS.jpg",
+                "Filter": [
+                    "News"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "108.1",
+        "GuideName": "KGWDT",
+        "Affiliate": "NBC",
+        "ImageURL": "https://img.hdhomerun.com/channels/US20378.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "Inside Edition",
+                "EpisodeNumber": "S39E63",
+                "EpisodeTitle": "TikTok Diamonds",
+                "Synopsis": "How you can buy a diamond in time for the holidays for the cheapest price imaginable.",
+                "OriginalAirdate": 1796774400,
+                "SeriesID": "C184110ENRGT5",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184110ENRGT5.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "First": 1,
+                "Title": "KGW News at Noon",
+                "OriginalAirdate": 1405987200,
+                "SeriesID": "C10902993ENC31F",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10902993ENC31F.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Mutual of Omaha's Wild Kingdom Protecting the Wild",
+                "EpisodeNumber": "S04E01",
+                "EpisodeTitle": "Return of the Jaguars",
+                "Synopsis": "Dr. Rae and Peter travel to a Costa Rican reserve where former cattle ranches have transformed into a thriving ecosystem for wildlife; working with jaguar researchers, they uncover why these apex predators thrive as they hunt nesting sea turtles.",
+                "OriginalAirdate": 1790985600,
+                "SeriesID": "C25783436ENJ181",
+                "ImageURL": "https://img.hdhomerun.com/titles/C25783436ENJ181.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "NBC News Daily",
+                "EpisodeNumber": "S2026E231",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C22712535ENBQXP",
+                "ImageURL": "https://img.hdhomerun.com/titles/C22712535ENBQXP.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796943600,
+                "Title": "Dateline",
+                "EpisodeNumber": "S05E05",
+                "EpisodeTitle": "The Waiting Car",
+                "Synopsis": "A man uses a dating site to meet and murder a college student.",
+                "OriginalAirdate": 1632009600,
+                "SeriesID": "C13159645ENZVN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C13159645ENZVN9.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796947200,
+                "Title": "Dateline",
+                "EpisodeNumber": "S10E10",
+                "EpisodeTitle": "The Day Dee Disappeared",
+                "Synopsis": "When Dee Warner vanishes from her farm, her family is alarmed as her car is still in the driveway and her wedding ring is left behind; after three years of countless leads and no answers, a single X-ray image reveals the truth.",
+                "OriginalAirdate": 1789948800,
+                "SeriesID": "C13159645ENZVN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C13159645ENZVN9.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "110.1",
+        "GuideName": "KOPBDT",
+        "Affiliate": "PBS",
+        "ImageURL": "https://img.hdhomerun.com/channels/US19609.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "J Schwanke's Life in Bloom",
+                "EpisodeNumber": "S01E12",
+                "EpisodeTitle": "Terrariums: Life Under Glass",
+                "Synopsis": "Terrarium-inspired recipes, crafts and entertaining arrangements.",
+                "OriginalAirdate": 1560729600,
+                "SeriesID": "C16643471ENJ46J",
+                "ImageURL": "https://img.hdhomerun.com/titles/C16643471ENJ46J.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "Spatchcock Funk",
+                "EpisodeNumber": "S03E01",
+                "EpisodeTitle": "The Morning After",
+                "Synopsis": "Dog hair (cocktail); kimchi potatoes; the \"Boss Breakfast Sandwich\"; French toast bread pudding.",
+                "OriginalAirdate": 1775520000,
+                "SeriesID": "C26690059EN8F1C",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26690059EN8F1C.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Christopher Kimball's Milk Street Television",
+                "EpisodeNumber": "S09E15",
+                "EpisodeTitle": "Backroads Romania",
+                "Synopsis": "Recipes for Romanian meatball soup, Romanian baked polenta with sour cream and cheese and Romanian moussaka.",
+                "OriginalAirdate": 1765584000,
+                "SeriesID": "C14396903ENONEV",
+                "ImageURL": "https://img.hdhomerun.com/titles/C14396903ENONEV.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Joy of Painting With Nicholas Hankins: Bob Ross' Unfinished Season",
+                "EpisodeNumber": "S01E03",
+                "EpisodeTitle": "Moonlit Serenade",
+                "Synopsis": "A gnarled old tree adorned with Spanish moss stands over a moonlit stream in a moody landscape.",
+                "OriginalAirdate": 1713139200,
+                "SeriesID": "C26874526ENMHN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26874526ENMHN9.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Joy of Painting With Nicholas Hankins: Bob Ross' Unfinished Season",
+                "EpisodeNumber": "S02E10",
+                "EpisodeTitle": "Appalachian Atmospheres",
+                "Synopsis": "A bright, late summer afternoon in the foothills of the Appalachian Mountains.",
+                "OriginalAirdate": 1756771200,
+                "SeriesID": "C26874526ENMHN9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C26874526ENMHN9.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Donkey Hodie",
+                "EpisodeNumber": "S02E04",
+                "EpisodeTitle": "Feelings Detectives; Clyde's Cloudy Day",
+                "Synopsis": "Duck Duck has a big feeling, but she doesn't know what it is; Clyde feels sad, so the pals give him time to feel better.",
+                "OriginalAirdate": 1692230400,
+                "SeriesID": "C19647832EN1387",
+                "ImageURL": "https://img.hdhomerun.com/titles/C19647832EN1387.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Rosie's Rules",
+                "EpisodeNumber": "S01E04",
+                "EpisodeTitle": "Movie Night; Rosie's Seashell Museum",
+                "Synopsis": "Rosie wants Javi's popcorn for family movie night, so she tries to find the perfect trade; Rosie makes a seashell museum at the beach.",
+                "OriginalAirdate": 1665014400,
+                "SeriesID": "C22744932ENOGRU",
+                "ImageURL": "https://img.hdhomerun.com/titles/C22744932ENOGRU.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Elinor Wonders Why",
+                "EpisodeNumber": "S01E06",
+                "EpisodeTitle": "Bird Song; No Need to Shout",
+                "Synopsis": "Noisy birds keep Elinor's dad awake; Elinor loses her voice just before she and her friends are supposed to sing for the class.",
+                "OriginalAirdate": 1600214400,
+                "SeriesID": "C18560222EN4WBO",
+                "ImageURL": "https://img.hdhomerun.com/titles/C18560222EN4WBO.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Alma's Way",
+                "EpisodeNumber": "S01E14",
+                "EpisodeTitle": "Alma's Nochebuena; Three Kings Day Do-Over",
+                "Synopsis": "Alma must learn a new way to celebrate when her family's Noche Buena traditions don't go as planned; Alma decides to make a do-over gift for Junior.",
+                "OriginalAirdate": 1639353600,
+                "SeriesID": "C20485752ENJX5I",
+                "ImageURL": "https://img.hdhomerun.com/titles/C20485752ENJX5I.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            }
+        ]
+    },
+    {
+        "GuideNumber": "112.1",
+        "GuideName": "KPTVDT",
+        "Affiliate": "FOX",
+        "ImageURL": "https://img.hdhomerun.com/channels/US24507.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Judge Judy",
+                "EpisodeNumber": "S17E19",
+                "EpisodeTitle": "Aspiring NY Singer Sued; Forcing My Hand",
+                "Synopsis": "A manager sues a young singer for repayment of a loan; a man sues his ex for repayment of multiple loans.",
+                "OriginalAirdate": 1348185600,
+                "SeriesID": "C184382ENVN01",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184382ENVN01.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "First": 1,
+                "Title": "12 O'Clock News",
+                "OriginalAirdate": 1474243200,
+                "SeriesID": "C13209792ENS60Q",
+                "ImageURL": "https://img.hdhomerun.com/titles/C13209792ENS60Q.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Biz Kid$",
+                "OriginalAirdate": 1199577600,
+                "SeriesID": "C341590EN9TJ5",
+                "ImageURL": "https://img.hdhomerun.com/titles/C341590EN9TJ5.jpg",
+                "Filter": [
+                    "Kids"
+                ]
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Think Big",
+                "EpisodeNumber": "S2012E03",
+                "EpisodeTitle": "Alisha and Natasha vs. Maggie and Bridget",
+                "Synopsis": "Disposable shields for water fountains; a net for removing frogs from tanks; LED bathtub toys; the Ping-Pong Tower Mini Challenge.",
+                "OriginalAirdate": 1332633600,
+                "SeriesID": "C9389159ENNAMD",
+                "ImageURL": "https://img.hdhomerun.com/titles/C9389159ENNAMD.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Dog Tales",
+                "EpisodeNumber": "S10E11",
+                "Synopsis": "Dogs learn herding techniques; the Siberian husky.",
+                "OriginalAirdate": 1535932800,
+                "SeriesID": "C369178ENE1J9",
+                "ImageURL": "https://img.hdhomerun.com/titles/C369178ENE1J9.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "Title": "Animal Rescue",
+                "EpisodeNumber": "S22E02",
+                "Synopsis": "Visiting a reptile sanctuary; training a bear to enrich its life; treating an injured barn owl.",
+                "OriginalAirdate": 1696636800,
+                "SeriesID": "C331133ENI5I8",
+                "ImageURL": "https://img.hdhomerun.com/titles/C331133ENI5I8.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "Title": "Family Feud",
+                "EpisodeNumber": "S25E129",
+                "OriginalAirdate": 1708905600,
+                "SeriesID": "C8314079ENHYPR",
+                "ImageURL": "https://img.hdhomerun.com/titles/C8314079ENHYPR.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Judy Justice",
+                "EpisodeNumber": "S02E09",
+                "EpisodeTitle": "Sword-Wielding Tenant",
+                "Synopsis": "A man sues his former landlord for a false arrest after a heated argument.",
+                "OriginalAirdate": 1668643200,
+                "SeriesID": "C20641302ENKN89",
+                "ImageURL": "https://img.hdhomerun.com/titles/C20641302ENKN89.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "132.1",
+        "GuideName": "KRCWDT",
+        "Affiliate": "CW",
+        "ImageURL": "https://img.hdhomerun.com/channels/US34621.png",
+        "Guide": [
+            {
+                "StartTime": 1796929200,
+                "EndTime": 1796932800,
+                "First": 1,
+                "Title": "The Jennifer Hudson Show",
+                "EpisodeNumber": "S05E61",
+                "Synopsis": "Jenna Fischer (movie \"Nimrods\"); authors Martin Luther King III and Arndrea Waters King (\"Happiness vs. Fulfillment: The Lie You've Been Sold and the Choice That Changes Everything\").",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C21805903EN5AR8",
+                "ImageURL": "https://img.hdhomerun.com/titles/C21805903EN5AR8.jpg"
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796936400,
+                "Title": "The Steve Wilkos Show",
+                "EpisodeNumber": "S16E49",
+                "EpisodeTitle": "You Just Got Married: Why Are You on My Show?",
+                "Synopsis": "After Ronald moved more than 2,000 miles to be with her, Alexis finds a condom in their garage and questions whom she really married; Julio suspects that new husband Jamie is cheating and has him on lockdown.",
+                "OriginalAirdate": 1674172800,
+                "SeriesID": "C185706ENDO6N",
+                "ImageURL": "https://img.hdhomerun.com/titles/C185706ENDO6N.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Scrabble",
+                "EpisodeNumber": "S01E09",
+                "OriginalAirdate": 1789603200,
+                "SeriesID": "C33793079ENTV48",
+                "ImageURL": "https://img.hdhomerun.com/titles/C33793079ENTV48.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "First": 1,
+                "Title": "Trivial Pursuit",
+                "EpisodeNumber": "S01E69",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C33793119EN1OI4",
+                "ImageURL": "https://img.hdhomerun.com/titles/C33793119EN1OI4.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796947200,
+                "First": 1,
+                "Title": "The Lars Larson Show",
+                "OriginalAirdate": 1093305600,
+                "SeriesID": "C946620ENZLYS",
+                "ImageURL": "https://img.hdhomerun.com/titles/C946620ENZLYS.jpg"
+            }
+        ]
+    },
+    {
+        "GuideNumber": "149.1",
+        "GuideName": "KPDXDT",
+        "Affiliate": "MNT",
+        "ImageURL": "https://img.hdhomerun.com/channels/US21255.png",
+        "Guide": [
+            {
+                "StartTime": 1796931000,
+                "EndTime": 1796932800,
+                "Title": "Locked On Seahawks",
+                "OriginalAirdate": 1704067200,
+                "SeriesID": "C29792074EN8FWZ",
+                "ImageURL": "https://img.hdhomerun.com/titles/C29792074EN8FWZ.jpg",
+                "Filter": [
+                    "News"
+                ]
+            },
+            {
+                "StartTime": 1796932800,
+                "EndTime": 1796934600,
+                "Title": "Judge Judy",
+                "EpisodeNumber": "S19E93",
+                "EpisodeTitle": "Big Dogs and Hot Tubs!; Only Child vs. Only Dad",
+                "Synopsis": "A huge dog jumps onto a hot tub, damaging it; a man sues his son and future daughter-in-law for repayment of a loan.",
+                "OriginalAirdate": 1417737600,
+                "SeriesID": "C184382ENVN01",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184382ENVN01.jpg"
+            },
+            {
+                "StartTime": 1796934600,
+                "EndTime": 1796936400,
+                "Title": "Adam's Law",
+                "EpisodeNumber": "S01E25",
+                "EpisodeTitle": "Mama Said Pay Me Back",
+                "Synopsis": "A mother-daughter feud erupts over a car, a horse, and household costs.",
+                "OriginalAirdate": 1790726400,
+                "SeriesID": "C33618025ENYS6J",
+                "ImageURL": "https://img.hdhomerun.com/titles/C33618025ENYS6J.jpg"
+            },
+            {
+                "StartTime": 1796936400,
+                "EndTime": 1796938200,
+                "Title": "Tribunal Justice",
+                "EpisodeNumber": "S02E44",
+                "EpisodeTitle": "Bug Phobia Face-Off",
+                "Synopsis": "A working student challenges her ex-landlord, alleging that her new studio apartment was a bug-infested nightmare; armed with texts, she demands a full refund, but the landlord fires back, accusing her of making it all up to ditch the lease.",
+                "OriginalAirdate": 1743033600,
+                "SeriesID": "C24616934EN8CHD",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24616934EN8CHD.jpg"
+            },
+            {
+                "StartTime": 1796938200,
+                "EndTime": 1796940000,
+                "Title": "Tribunal Justice",
+                "EpisodeNumber": "S02E08",
+                "EpisodeTitle": "Friendship Collision Course",
+                "Synopsis": "A woman sues her former best friend for damaging her car in an altercation with her boyfriend's girlfriend.",
+                "OriginalAirdate": 1738713600,
+                "SeriesID": "C24616934EN8CHD",
+                "ImageURL": "https://img.hdhomerun.com/titles/C24616934EN8CHD.jpg"
+            },
+            {
+                "StartTime": 1796940000,
+                "EndTime": 1796941800,
+                "Title": "Judy Justice",
+                "EpisodeNumber": "S02E07",
+                "EpisodeTitle": "Fighting While High",
+                "Synopsis": "Half sisters wield a broomstick and a knife in violent disputes against each other; both filed restraining orders and sue for damages.",
+                "OriginalAirdate": 1668470400,
+                "SeriesID": "C20641302ENKN89",
+                "ImageURL": "https://img.hdhomerun.com/titles/C20641302ENKN89.jpg"
+            },
+            {
+                "StartTime": 1796941800,
+                "EndTime": 1796943600,
+                "First": 1,
+                "Title": "Divorce Court",
+                "EpisodeNumber": "S28E63",
+                "EpisodeTitle": "Brittany Baca vs. Andrew Lorenzo-Milone: Trust in Question",
+                "Synopsis": "Couple faces a critical moment as accusations of infidelity lead to insights from a body language expert.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C184568EN2SKC",
+                "ImageURL": "https://img.hdhomerun.com/titles/C184568EN2SKC.jpg"
+            },
+            {
+                "StartTime": 1796943600,
+                "EndTime": 1796945400,
+                "First": 1,
+                "Title": "Hot Bench",
+                "EpisodeNumber": "S13E62",
+                "EpisodeTitle": "Divide and Conquer",
+                "Synopsis": "A man says his furniture was damaged and withheld after he broke up with his ex; she says the furniture was shared, and he still owes money.",
+                "OriginalAirdate": 1796860800,
+                "SeriesID": "C10911935EN0TOW",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10911935EN0TOW.jpg"
+            },
+            {
+                "StartTime": 1796945400,
+                "EndTime": 1796947200,
+                "Title": "Hot Bench",
+                "EpisodeNumber": "S12E48",
+                "EpisodeTitle": "Ruff Breakup",
+                "Synopsis": "Love, loss and a bulldog spark a bitter courtroom battle; a woman says her ex-partner left her alone and stiffed her on veterinary bills; he says the dog was theirs and loans went unpaid.",
+                "OriginalAirdate": 1762905600,
+                "SeriesID": "C10911935EN0TOW",
+                "ImageURL": "https://img.hdhomerun.com/titles/C10911935EN0TOW.jpg"
+            }
+        ]
+    }
+]

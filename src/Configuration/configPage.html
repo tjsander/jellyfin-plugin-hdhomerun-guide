@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>HDHomeRun Guide</title>
+</head>
+<body>
+    <div id="HdHomeRunGuideConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-checkbox">
+        <div data-role="content">
+            <div class="content-primary">
+                <h2 class="sectionTitle">HDHomeRun Guide</h2>
+                <p>
+                    Downloads the free listings SiliconDust provides for your tuner (usually 36–48 hours ahead)
+                    and writes them as an XMLTV file. To use it, add an <b>XMLTV</b> provider under
+                    Live TV → TV Guide Data Providers and give it the output path below.
+                </p>
+                <form id="HdHomeRunGuideConfigForm">
+                    <div class="inputContainer">
+                        <input is="emby-input" type="text" id="TunerAddress" label="Tuner address" />
+                        <div class="fieldDescription">IP address or host name of the HDHomeRun, e.g. 192.168.1.29.</div>
+                    </div>
+                    <div class="inputContainer">
+                        <input is="emby-input" type="number" id="HoursAhead" min="6" max="168" label="Hours of listings to request" />
+                        <div class="fieldDescription">SiliconDust rarely has more than about 48 hours.</div>
+                    </div>
+                    <div class="inputContainer">
+                        <input is="emby-input" type="text" id="OutputPath" label="XMLTV output file" />
+                        <div class="fieldDescription">Paste this path into the XMLTV provider.</div>
+                    </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label>
+                            <input is="emby-checkbox" type="checkbox" id="TriggerGuideRefresh" />
+                            <span>Run Jellyfin's Refresh Guide task after writing the file</span>
+                        </label>
+                    </div>
+                    <p>
+                        The file is rebuilt at startup and every 6 hours. To build it now, run
+                        <b>Refresh HDHomeRun guide file</b> under Scheduled Tasks → Live TV.
+                    </p>
+                    <div>
+                        <button is="emby-button" type="submit" class="raised button-submit block emby-button">
+                            <span>Save</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <script type="text/javascript">
+            var HdHomeRunGuideConfig = {
+                pluginUniqueId: 'b1b36e63-73c3-48bf-b255-e110f7cdb698'
+            };
+
+            document.querySelector('#HdHomeRunGuideConfigPage')
+                .addEventListener('pageshow', function () {
+                    Dashboard.showLoadingMsg();
+                    ApiClient.getPluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId).then(function (config) {
+                        document.querySelector('#TunerAddress').value = config.TunerAddress || '';
+                        document.querySelector('#HoursAhead').value = config.HoursAhead || 48;
+                        document.querySelector('#OutputPath').value = config.OutputPath || '';
+                        document.querySelector('#TriggerGuideRefresh').checked = !!config.TriggerGuideRefresh;
+                        Dashboard.hideLoadingMsg();
+                    });
+                });
+
+            document.querySelector('#HdHomeRunGuideConfigForm')
+                .addEventListener('submit', function (e) {
+                    Dashboard.showLoadingMsg();
+                    ApiClient.getPluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId).then(function (config) {
+                        config.TunerAddress = document.querySelector('#TunerAddress').value.trim();
+                        config.HoursAhead = parseInt(document.querySelector('#HoursAhead').value, 10) || 48;
+                        config.OutputPath = document.querySelector('#OutputPath').value.trim();
+                        config.TriggerGuideRefresh = document.querySelector('#TriggerGuideRefresh').checked;
+                        ApiClient.updatePluginConfiguration(HdHomeRunGuideConfig.pluginUniqueId, config).then(function (result) {
+                            Dashboard.processPluginConfigurationUpdateResult(result);
+                        });
+                    });
+                    e.preventDefault();
+                    return false;
+                });
+        </script>
+    </div>
+</body>
+</html>
