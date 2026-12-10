@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "b1b36e63-73c3-48bf-b255-e110f7cdb698",
+    "versions": [
+      {
+        "version": "0.9.0.0",
+        "changelog": "First test build for live testing on Jellyfin 12.4.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjsander/jellyfin-plugin-hdhomerun-guide/releases/download/v0.9.0/hdhomerun-guide_0.9.0.0.zip",
+        "checksum": "1ebb0a30753a9217d5b98646c51d1afa",
+        "timestamp": "2026-12-10T19:59:25Z"
+      }
+    ],
+    "name": "HDHomeRun Guide",
+    "description": "Writes an XMLTV guide file from the free guide data SiliconDust provides to HDHomeRun tuners.",
+    "overview": "Free HDHomeRun guide data for Jellyfin Live TV",
+    "owner": "tjsander",
+    "category": "Live TV",
+    "imageUrl": ""
+  }
+]
